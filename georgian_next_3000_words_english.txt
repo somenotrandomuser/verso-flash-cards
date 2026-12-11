@@ -1,0 +1,3000 @@
+სახელი - name
+გვარი - surname
+ასაკი - age
+გოგონა - girl
+ვაჟი - son, boy
+მამიდა - paternal aunt
+ბიცოლა - uncle's wife
+ერი - nation
+თაობა - generation
+მედდა - nurse
+მუშა - worker
+მეფე - king
+გმირი - hero
+მტერი - enemy
+გუნდი - team
+ჩვილი - infant
+ორსული - pregnant
+ჭერი - ceiling
+საკეტი - lock
+დივანი - sofa
+კარადა - wardrobe, cupboard
+თარო - shelf
+სარკე - mirror
+ხალიჩა - carpet
+ფარდა - curtain
+ბალიში - pillow
+საბანი - blanket
+ლეიბი - mattress
+ზეწარი - bedsheet
+ღუმელი - oven, stove
+ქურა - stove
+ქვაბი - pot
+ტაფა - frying pan
+თეფში - plate
+კოვზი - spoon
+ბოთლი - bottle
+ქილა - jar, can
+ყუთი - box
+პარკი - park, plastic bag
+კალათა - basket
+ვედრო - bucket
+ცოცხი - broom
+ნათურა - light bulb
+სანათი - lamp
+მაუსი - mouse (computer)
+კაბელი - cable
+რვეული - notebook
+საფულე - wallet
+მონეტა - coin
+კამერა - camera
+რადიო - radio
+ჩაქუჩი - hammer
+ნემსი - needle
+ძაფი - thread
+მასალა - material
+შუშა - glass
+მინა - glass, windowpane
+ლითონი - metal
+რკინა - iron
+ხე - tree, wood
+ქვა - stone
+აგური - brick
+მამაკაცი - man, male
+ბეტონი - concrete
+მიწა - earth, land, soil
+ქალიშვილი - daughter, young woman
+ქვიშა - sand
+მტვერი - dust
+შვილიშვილი - grandchild
+ნაგავი - garbage
+ლაქა - stain, spot
+სუნი - smell
+ბიძაშვილი - cousin
+მასპინძელი - host
+პიროვნება - personality, individual
+პორტი - port
+მოსახლეობა - population
+ხელმძღვანელი - leader, supervisor
+დირექტორი - director
+მენეჯერი - manager
+თეატრი - theater
+კინო - cinema
+პაციენტი - patient
+კაფე - cafe
+მყიდველი - buyer
+ბარი - bar, plain, spade
+მზარეული - cook
+მიმტანი - waiter
+ტაძარი - temple, cathedral
+ჯარისკაცი - soldier
+ინჟინერი - engineer
+აუზი - pool
+პროგრამისტი - programmer
+მხატვარი - artist, painter
+პლაჟი - beach
+მწერალი - writer
+მომღერალი - singer
+მსახიობი - actor
+მუსიკოსი - musician
+ჟურნალისტი - journalist
+იურისტი - lawyer
+გემი - ship
+ადვოკატი - attorney
+ნავი - boat
+მოსამართლე - judge
+სპორტსმენი - athlete
+ძრავა - engine
+მეწარმე - entrepreneur
+პროფესორი - professor
+ექსპერტი - expert
+ბილეთი - ticket
+მონაწილე - participant
+წარმომადგენელი - representative
+ვიზა - visa
+მინისტრი - minister
+საბუთი - document
+დედოფალი - queen
+ბარგი - luggage
+ანგელოზი - angel
+პარტნიორი - partner
+საცობი - traffic jam, cork
+კონკურენტი - competitor
+ტურისტი - tourist
+მგზავრი - passenger
+ავარია - accident, breakdown
+გამვლელი - passerby
+რიგი - queue, order
+მოზარდი - teenager
+ზრდასრული - adult
+ფქვილი - flour
+ბრინჯი - rice
+საძინებელი - bedroom
+დერეფანი - corridor
+ნიორი - garlic
+სართული - floor, storey
+შესასვლელი - entrance
+გასასვლელი - exit
+საით - in which direction
+ბარდა - peas
+სავარძელი - armchair
+სოკო - mushroom
+მსხალი - pear
+აქედან - from here
+იქიდან - from there
+ლიმონი - lemon
+ატამი - peach
+აქეთ - this way
+ქლიავი - plum
+იქით - that way
+შუაში - in the middle
+შამპუნი - shampoo
+ჯაგრისი - brush
+ვაღებ, გავაღე, გავაღებ - to open (a door)
+ნესვი - melon
+სავარცხელი - comb
+კაკალი - nut, walnut tree
+ვკრავ, შევკარი, შევკრავ - to bind, tie, close
+თხილი - hazelnut
+ვხურავ, დავხურე, დავხურავ - to close, cover
+ნიგოზი - walnut
+ჩაიდანი - kettle
+ვაქრობ, ჩავაქრე, ჩავაქრობ - to extinguish, turn off
+ჯემი - jam
+მაზეგ - in three days
+ვანთებ, ავანთე, ავანთებ - to light, turn on
+ტორტი - cake
+ფინჯანი - cup
+დღისით - during the day
+ვაქნევ, გავაქნიე, გავაქნევ - to wave, shake
+მეორედ - for the second time
+მაწონი - Georgian fermented milk
+ჩანგალი - fork
+ვიქნევ, მოვიქნიე, მოვიქნევ - to swing (a limb)
+ხაჭო - cottage cheese
+სუპი - soup
+ვფქვავ, დავფქვი, დავფქვავ - to grind
+ვთლი, გავთალე, გავთლი - to peel, whittle
+ჯერაც - still, even now
+ღვინო - wine
+ლუდი - beer
+უეცრად - suddenly
+ვწურავ, გავწურე, გავწურავ - to squeeze out, strain
+არაყი - vodka, spirits
+ჩქარა - quickly
+ვჭყლეტ, დავჭყლიტე, დავჭყლეტ - to crush
+ჩაი - tea
+ყავა - coffee
+ვზელ, მოვზილე, მოვზელ - to knead
+წვენი - juice
+ელექტროენერგია - electricity
+ვასხამ, დავასხი, დავასხამ - to pour onto
+გათბობა - heating
+რთულად - with difficulty, in a complicated way
+კლავიატურა - keyboard
+გემო - taste
+ვღეჭავ, დავღეჭე, დავღეჭავ - to chew
+სუნელი - spice, seasoning
+დამტენი - charger
+მეტად - more, particularly
+სოუსი - sauce
+მავთული - wire
+მენიუ - menu
+ულუფა - portion
+ელემენტი - element, battery cell
+საუზმე - breakfast
+ბატარეა - battery
+სადილი - lunch, dinner
+ვიწოვ, შევიწოვე, შევიწოვ - to absorb, suck in
+ფანქარი - pencil
+ქაღალდი - paper
+კანი - skin, peel
+კონვერტი - envelope
+კურკა - fruit stone, pit
+თესლი - seed
+შუბლი - forehead
+სათამაშო - toy
+წარბი - eyebrow
+უთუოდ - surely
+ტუჩი - lip
+კარიბჭე - gate
+მხარი - shoulder
+ვაცვამ, ჩავაცვი, ჩავაცვამ - to dress someone
+ხელსაწყო - tool
+მკლავი - arm
+მაკრატელი - scissors
+იდაყვი - elbow
+მაჯა - wrist
+ქსოვილი - fabric, tissue
+ვკერავ, შევკერე, შევკერავ - to sew
+მკერდი - chest, breast
+ზურგი - back
+პლასტმასი - plastic
+ჩუმად - quietly
+ვქსოვ, მოვქსოვე, მოვქსოვ - to knit, weave
+ტერფი - foot
+ქუსლი - heel
+ფილტვი - lung
+ღვიძლი - liver
+ვაფენ, დავაფინე, დავაფენ - to spread out
+ძვალი - bone
+ვკეცავ, დავკეცე, დავკეცავ - to fold
+კუნთი - muscle
+ნერვი - nerve
+უფასოდ - free of charge
+ვფუთავ, შევფუთე, შევფუთავ - to pack, wrap
+ხველა - cough
+გრიპი - flu
+ვირუსი - virus
+ვაძრობ, მოვაძრე, მოვაძრობ - to pull off, remove
+აბი - pill
+გამზირი - avenue
+გვირაბი - tunnel
+რაკი - since, because
+ნავსადგური - harbor
+სუპერმარკეტი - supermarket
+თუკი - if
+კლინიკა - clinic
+ვაწერ, დავაწერე, დავაწერ - to write on, label
+წინაშე - before, in front of
+ტრავმა - injury, trauma
+ბიბლიოთეკა - library
+მუზეუმი - museum
+ძალა - strength, force
+ნეტა - if only, I wonder
+ძილი - sleep
+ქარხანა - factory
+სტადიონი - stadium
+დარბაზი - hall, gym
+ყურე - bay
+სანაპირო - coast, waterfront
+სრუტე - strait
+ავტომობილი - automobile
+ჯინსი - jeans
+მიკროავტობუსი - minibus
+ხეობა - valley, gorge
+თვითმფრინავი - airplane
+ველოსიპედი - bicycle
+ხევი - ravine
+პალტო - coat
+მოტოციკლი - motorcycle
+ბორცვი - hill, mound
+წინდა - sock
+ჩექმა - boot
+ცამეტი - thirteen
+ბორბალი - wheel
+კეპი - cap
+ქუდი - hat
+საწვავი - fuel
+შარფი - scarf
+ბენზინი - gasoline
+ფერდი - flank, slope
+ქამარი - belt
+პასპორტი - passport
+ბეჭედი - ring, seal
+მღვიმე - cave
+საყურე - earring
+დოკუმენტი - document
+ოცი - twenty
+ჩემოდანი - suitcase
+ღილი - button
+მოგზაურობა - journey, travel
+ზომა - size, measure
+მარშრუტი - route
+ორმოცი - forty
+მოძრაობა - movement, traffic
+მდელო - meadow
+თეთრი - white, tetri
+სამოცი - sixty
+შუქნიშანი - traffic light
+სიჩქარე - speed
+მგზავრობა - journey, ride
+ჭაობი - swamp
+გასეირნება - walk, stroll
+ვანდობ, მივანდე, მივანდობ - to entrust
+ტბორი - pond
+მაკარონი - pasta
+გუბე - puddle
+მეოთხე - fourth
+პომიდორი - tomato
+მეხუთე - fifth
+ყინული - ice
+სტაფილო - carrot
+ნაკადი - stream, flow
+კომბოსტო - cabbage
+ვათვალიერებ, დავათვალიერე, დავათვალიერებ - to look around, browse
+ნისლი - fog
+ბადრიჯანი - eggplant
+მერვე - eighth
+რანაირად - in what way
+ჭექა - thunder
+ვათენებ, გავათენე, გავათენებ - to stay up through the night
+დენა - flow
+ელვა - lightning, zipper
+მეცხრე - ninth
+როდემდე - until when
+ვაბრაზებ, გავაბრაზე, გავაბრაზებ - to anger
+დინება - current, flow
+სიმინდი - corn
+მეათე - tenth
+სადამდე - how far, up to where
+ვაწყენინებ, ვაწყენინე, ვაწყენინებ - to offend, upset
+ტალღა - wave
+ჩრდილი - shadow, shade
+ფორთოხალი - orange
+ვახარებ, გავახარე, გავახარებ - to make happy
+კვამლი - smoke
+უშნო - ugly, unattractive
+მანდარინი - mandarin
+ვაშინებ, შევაშინე, შევაშინებ - to frighten
+ოკეანე - ocean
+ვიწრო - narrow
+მაქედან - from there near you
+წყარო - source, spring
+ვაკვირვებ, გავაკვირვე, გავაკვირვებ - to surprise
+სქელი - thick
+გარგარი - apricot
+ვამშვიდებ, დავამშვიდე, დავამშვიდებ - to calm someone
+გორა - hill
+თხელი - thin
+ველი - field, plain
+ვაღვიძებ, გავაღვიძე, გავაღვიძებ - to wake someone
+ალუბალი - sour cherry
+გრილი - cool
+უდაბნო - desert
+მარწყვი - strawberry
+ვაძინებ, დავაძინე, დავაძინებ - to put to sleep
+მყარი - solid, firm
+ირგვლივ - around
+საზამთრო - watermelon
+ნაპირი - shore, bank
+პირდაპირ - directly, straight
+კლდე - rock, cliff
+მარცხნივ - to the left
+ტოტი - branch
+არხი - canal, channel
+ფესვი - root
+მრუდე - crooked, curved
+მარჯვნივ - to the right
+ვარდი - rose
+ბასრი - sharp
+ძაღლი - dog
+კანფეტი - candy
+ბლაგვი - blunt
+კატა - cat
+გუშინწინ - the day before yesterday
+ვენახი - vineyard
+ცხენი - horse
+ორცხობილა - biscuit, cookie
+ძროხა - cow
+იოგურტი - yogurt
+ვაზი - grapevine
+ნათელი - bright, clear
+ღორი - pig
+ბნელი - dark
+ცხვარი - sheep
+საბოლოოდ - ultimately
+ბუჩქი - bush
+არაჟანი - sour cream
+თხა - goat
+ტკბილი - sweet
+ვაქუცმაცებ, დავაქუცმაცე, დავაქუცმაცებ - to chop up
+დასაწყისში - at the beginning
+ვირი - donkey
+ფიჭვი - pine
+მჟავე - sour
+პერიოდულად - periodically
+წვნიანი - soup, broth
+თაგვი - mouse
+ნაძვი - spruce, fir
+ვჭედავ, გავჭედე, გავჭედავ - to jam, forge
+დათვი - bear
+მუხა - oak
+მგელი - wolf
+მელა - fox
+არყი - birch
+ლომი - lion
+არასწორად - incorrectly
+ვეფხვი - tiger
+მარტივად - simply, easily
+ტირიფი - willow
+სასმელი - drink, beverage
+სპილო - elephant
+მინერალი - mineral
+ვყლაპავ, გადავყლაპე, გადავყლაპავ - to swallow
+ნაწილობრივ - partially
+ჩიტი - bird
+მტრედი - pigeon, dove
+ვასინჯებ, გავასინჯე, გავასინჯებ - to let someone taste
+ვფარავ, დავფარე, დავფარავ - to cover, conceal
+იხვი - duck
+ნაკლებად - less
+ვსინჯავ, გავსინჯე, გავსინჯავ - to taste, try out
+ნერგი - sapling
+ბატი - goose
+იმდენად - to such an extent
+მამალი - rooster
+კვირტი - bud
+ამდენად - thus, to this extent
+გველი - snake
+ბაყაყი - frog
+ამგვარად - in this way
+ვახშამი - dinner, supper
+ღერო - stem
+ვყნოსავ, დავყნოსე, დავყნოსავ - to sniff
+მწერი - insect
+ვპარავ, მოვპარე, მოვპარავ - to steal from
+დესერტი - dessert
+პირიქით - on the contrary, the other way around
+ვიხუტებ, ჩავიხუტე, ჩავიხუტებ - to embrace, hold close
+ღრმა - deep
+შემთხვევით - accidentally, by chance
+ბუზი - fly
+ვივარცხნი, დავივარცხნე, დავივარცხნი - to comb my hair
+კოღო - mosquito
+სპეციალურად - specially, deliberately
+ეკალი - thorn
+ვიპარსავ, გავიპარსე, გავიპარსავ - to shave myself
+განზრახ - intentionally
+პეპელა - butterfly
+ვპარსავ, გავპარსე, გავპარსავ - to shave someone
+ობობა - spider
+წამწამი - eyelash
+ფრთა - wing
+საბედნიეროდ - fortunately
+კუდი - tail
+ფაქტობრივად - actually, virtually
+ხეხილი - fruit trees
+ვიხურავ, დავიხურე, დავიხურავ - to put on a hat
+ბოროტი - evil, malicious
+პრაქტიკულად - practically
+ფრჩხილი - nail
+მარტი - March
+ვიფარებ, დავიფარე, დავიფარებ - to cover myself
+მაგალითად - for example
+აპრილი - April
+ვიკერავ, შევიკერე, შევიკერავ - to sew for myself
+ოფიციალურად - officially
+მაისი - May
+ვსჯი, დავსაჯე, დავსჯი - to punish
+გულმკერდი - chest
+ივნისი - June
+საჯაროდ - publicly
+ივლისი - July
+ვჩივი, ვიჩივლე, ვიჩივლებ - to complain, sue
+ბუკეტი - bouquet
+ხმამაღლა - aloud, loudly
+ვაუთოებ, გავაუთოე, გავაუთოებ - to iron
+ვუჩივი, ვუჩივლე, ვუჩივლებ - to file a complaint against
+მცდარი - mistaken, false
+ფრთხილად - carefully
+ვაპრიალებ, გავაპრიალე, გავაპრიალებ - to polish
+თანაბრად - equally, evenly
+ჩრდილოეთი - north
+თირკმელი - kidney
+ქოთანი - flowerpot
+ცრუ - false, deceitful
+უშუალოდ - directly, immediately
+სამხრეთი - south
+ყალბი - fake, counterfeit
+დამოუკიდებლად - independently
+აღმოსავლეთი - east
+აწმყო - present
+ხერხემალი - spine
+ხელახლა - anew, again
+სუნთქვა - breathing
+დასავლეთი - west
+ვათავისუფლებ, გავათავისუფლე, გავათავისუფლებ - to release, liberate
+დროებით - temporarily
+ტიტა - tulip
+ვთავისუფლდები, გავთავისუფლდი, გავთავისუფლდები - to become free
+ჩრდილოეთით - northward, to the north
+მუდმივად - constantly, permanently
+ვიშორებ, მოვიშორე, მოვიშორებ - to get rid of
+ეპოქა - era
+დაუყოვნებლივ - immediately
+ინფექცია - infection
+სამხრეთით - southward, to the south
+ია - violet (flower)
+თანდათან - gradually
+ვიტამინი - vitamin
+ვაძევებ, გავაძევე, გავაძევებ - to expel
+აღმოსავლეთით - eastward, to the east
+ამაყი - proud
+ზედმეტად - excessively, too much
+ანალიზი - analysis, medical test
+დასავლეთით - westward, to the west
+ოპერაცია - operation, surgery
+ვაწებებ, დავაწებე, დავაწებებ - to stick, glue on
+მკურნალობა - treatment
+ჭრილობა - wound
+ზარალი - loss, damage
+ალერგია - allergy
+მიმართებით - in relation to
+სესხი - loan
+ბამბა - cotton
+ვუთითებ, მივუთითე, მივუთითებ - to indicate, point out
+აღმოსავლური - eastern, oriental
+ენერგია - energy
+ვნიშნავ, დავნიშნე, დავნიშნავ - to appoint, mark
+მატყლი - wool
+დასავლური - western
+უხვი - abundant, generous
+სიზმარი - dream (during sleep)
+ვინიშნავ, ჩავინიშნე, ჩავინიშნავ - to make a note of
+მშვიდობით - farewell
+სილამაზე - beauty
+ძუნწი - stingy
+ვაფიქსირებ, დავაფიქსირე, დავაფიქსირებ - to record, register
+კონტინენტი - continent
+სიცოცხლე - life
+ტყავი - leather, hide
+ვადასტურებ, დავადასტურე, დავადასტურებ - to confirm
+სიკვდილი - death
+ვიკლებ, დავიკელი, დავიკლებ - to lose weight, decrease
+ნახევარკუნძული - peninsula
+დაბადება - birth
+ვამტკიცებ, დავამტკიცე, დავამტკიცებ - to prove, approve
+ბეწვი - fur
+ორსულობა - pregnancy
+მამაცი - brave
+ვაფუძნებ, დავაფუძნე, დავაფუძნებ - to found, establish
+პერანგი - shirt
+სწავლა - study, learning
+მაისური - T-shirt
+ვასაბუთებ, დავასაბუთე, დავასაბუთებ - to substantiate
+კურსი - course, rate
+შარვალი - trousers
+რასაკვირველია - of course
+ულვაში - mustache
+ვაზუსტებ, დავაზუსტე, დავაზუსტებ - to clarify, specify
+კლასი - class
+აგრეთვე - also, as well
+ტესტი - test
+ქვედაკაბა - skirt
+წვერი - beard, tip
+ქურთუკი - jacket
+ყველანაირი - every kind of
+ჭაღარა - gray hair, gray-haired
+თერთმეტი - eleven
+ქულა - point, score
+სვიტერი - sweater
+საგანი - subject, object
+თორმეტი - twelve
+მელოტი - bald
+ვაფორმებ, გავაფორმე, გავაფორმებ - to formalize, decorate
+მწვერვალი - peak, summit
+სტატია - article
+ვაფინანსებ, დავაფინანსე, დავაფინანსებ - to finance
+თმიანი - hairy
+თოთხმეტი - fourteen
+ფერდობი - slope
+ვაბანდებ, დავაბანდე, დავაბანდებ - to invest
+თხუთმეტი - fifteen
+ვსესხულობ, ვისესხე, ვისესხებ - to borrow
+ხელთათმანი - glove
+უნიჭო - untalented
+თექვსმეტი - sixteen
+ხუჭუჭა - curly
+ვასესხებ, ვასესხე, ვასესხებ - to lend
+ჩვიდმეტი - seventeen
+ქსელი - network
+უღელტეხილი - mountain pass
+სათვალე - glasses
+ხვეული - curled
+თვრამეტი - eighteen
+აუდიო - audio
+ვაქირავებ, გავაქირავე, გავაქირავებ - to rent out
+ცხრამეტი - nineteen
+ალბომი - album
+ნიკაპი - chin
+სამაჯური - bracelet
+გამოქვაბული - cave
+ყელსაბამი - necklace
+ლოყა - cheek
+ვიქმნები, შევიქმენი, შევიქმნები - to be created
+ოცდაათი - thirty
+მინდორი - field, meadow
+ვშოულობ, ვიშოვე, ვიშოვი - to earn, obtain
+ყბა - jaw
+მატჩი - match
+ცისფერი - light blue
+ორმოცდაათი - fifty
+ნარინჯისფერი - orange (color)
+ვაგირავებ, დავაგირავე, დავაგირავებ - to pawn, mortgage
+საძოვარი - pasture
+მარცხი - defeat, failure
+ნაცრისფერი - gray
+ვაკისრებ, დავაკისრე, დავაკისრებ - to impose, assign (a duty)
+სამოცდაათი - seventy
+ცრემლი - tear
+ყავისფერი - brown
+ოთხმოცი - eighty
+ვკისრულობ, ვიკისრე, ვიკისრებ - to undertake, assume responsibility
+ვარდისფერი - pink
+იისფერი - violet
+ოთხმოცდაათი - ninety
+ვავალებ, დავავალე, დავავალებ - to assign, instruct
+ოქროსფერი - golden
+მილიარდი - billion
+ვერცხლისფერი - silver-colored
+ჯარი - army
+მეოთხედი - quarter
+ვარსკვლავი - star
+ვენდობი, ვენდე, ვენდობი - to trust
+ოფლი - sweat
+პლანეტა - planet
+ვემორჩილები, დავემორჩილე, დავემორჩილები - to obey
+კოსმოსი - outer space
+ჯარიმა - fine
+ღრუბელი - cloud
+ვბატონობ, ვიბატონე, ვიბატონებ - to dominate, reign
+ნაკადული - stream
+ციხე - prison, fortress
+მეექვსე - sixth
+ლორწო - mucus
+ვებმები, ჩავები, ჩავებმები - to get involved, become entangled
+ქარიშხალი - storm
+მეშვიდე - seventh
+ვმონაწილეობ, ვმონაწილეობდი, მივიღებ მონაწილეობას - to participate
+ვაწევრიანებ, გავაწევრიანე, გავაწევრიანებ - to enroll as a member
+ცისარტყელა - rainbow
+ვქაჩავ, მოვქაჩე, მოვქაჩავ - to pull
+ემოცია - emotion
+კლიმატი - climate
+ვწელავ, გავწელე, გავწელავ - to stretch
+უამრავი - numerous, countless
+ვახორციელებ, განვახორციელე, განვახორციელებ - to implement, carry out
+ბრაზი - anger
+ტალღოვანი - wavy
+ვნერგავ, დავნერგე, დავნერგავ - to introduce, implement
+ვხრავ, მოვხარე, მოვხრავ - to bend
+მუშტი - fist
+ვასაქმებ, დავასაქმე, დავასაქმებ - to employ
+ჩანჩქერი - waterfall
+ვშრომობ, ვიშრომე, ვიშრომებ - to labor, work hard
+შადრევანი - fountain
+ვღუნავ, გავღუნე, გავღუნავ - to bend (something)
+ნდობა - trust
+წყალსაცავი - reservoir
+ვაწესებ, დავაწესე, დავაწესებ - to establish, impose
+კუნძული - island
+ვარჭობ, ჩავარჭე, ჩავარჭობ - to stick in, stab
+ტყუილი - lie, falsehood
+ვაწესრიგებ, მოვაწესრიგე, მოვაწესრიგებ - to put in order
+მრგვალი - round
+კაშხალი - dam
+თეძო - hip
+გიჟი - crazy person, crazy
+ბრტყელი - flat
+გიჟური - crazy, wild
+ვინტერესდები, დავინტერესდი, დავინტერესდები - to become interested
+ვაინტერესებ, დავაინტერესე, დავაინტერესებ - to interest someone
+შანსი - chance
+წვივი - shin
+ვიზიდავ, მივიზიდე, მივიზიდავ - to attract
+ვკბენ, ვუკბინე, ვუკბენ - to bite
+ხერხი - method, trick
+ფასიანი - paid, subject to a fee
+კოჭი - ankle
+ვიზიანებ, დავიზიანე, დავიზიანებ - to injure myself
+ნიშანი - sign, mark
+ზღვარი - limit, boundary
+ვაზიანებ, დავაზიანე, დავაზიანებ - to damage, injure
+ვიფხან, მოვიფხანე, მოვიფხან - to scratch oneself
+სანდო - trustworthy, reliable
+რიცხვი - number
+ნომერი - number, hotel room
+მყესი - tendon
+სია - list
+ვხეხავ, გავხეხე, გავხეხავ - to scrub, grate
+სივრცე - space
+კურდღელი - rabbit
+ვიჭედები, გავიჭედე, გავიჭედები - to get stuck
+ვაპობ, გავაპე, გავაპობ - to split open
+ორგული - disloyal
+გემრიელი - tasty
+ხაზი - line
+ვხლეჩ, გავხლიჩე, გავხლეჩ - to split, tear apart
+საეჭვო - suspicious, doubtful
+მარჯვენა - right (side)
+წრე - circle
+ვხევ, დავხიე, დავხევ - to tear
+მარცხენა - left (side)
+თანამედროვე - modern, contemporary
+ვიცლები, დავიცალე, დავიცლები - to become empty
+საყვარელი - beloved, favorite, cute
+კიდე - edge
+მაიმუნი - monkey
+ვივსები, შევივსე, შევივსები - to fill up (intransitive)
+ვხნავ, მოვხანი, მოვხნავ - to plow
+ძირი - base, bottom
+ნეკნი - rib
+დამოუკიდებელი - independent
+ვიფანტები, გავიფანტე, გავიფანტები - to disperse
+ვთესავ, დავთესე, დავთესავ - to sow
+ფრინველი - bird
+დროებითი - temporary
+ჩონჩხი - skeleton
+ვფანტავ, გავფანტე, გავფანტავ - to scatter
+ვრგავ, დავრგე, დავრგავ - to plant
+ნორმალური - normal
+ფაქტი - fact
+ვრწყავ, მოვრწყე, მოვრწყავ - to water plants
+დადებითი - positive
+ვეფარები, ამოვეფარე, ამოვეფარები - to shelter behind
+ვკრეფ, მოვკრიფე, მოვკრეფ - to pick, gather
+უარყოფითი - negative
+ქალა - skull
+ვაძვრები, გავძვერი, გავძვრები - to squeeze through
+ხშირი - frequent
+სასიამოვნო - pleasant
+ვძვრები, გამოვძვერი, გამოვძვრები - to crawl out, slip out
+გასაგები - understandable
+ნაკლი - flaw, shortcoming
+გაუგებარი - incomprehensible, confusing
+ეფექტი - effect
+ფუტკარი - bee
+ვიპარავ, მოვიპარე, მოვიპარავ - to steal
+როლი - role
+ვეპარები, მივეპარე, მივეპარები - to sneak up on
+ზედაპირული - superficial
+ვაშრობ, გავაშრე, გავაშრობ - to dry (something)
+ჭიანჭველა - ant
+წლიური - annual
+ჭიპი - navel
+მოკრძალებული - modest
+ვიპარები, გავიპარე, გავიპარები - to sneak away
+ვშრები, გავშრი, გავშრები - to dry out
+ეკლიანი - thorny
+დღიური - daily, diary
+თავაზიანი - polite
+ვიტაცებ, გავიტაცე, გავიტაცებ - to abduct, seize
+ზრდილობიანი - well-mannered
+ბოსტანი - vegetable garden
+უზრდელი - ill-mannered
+ვძარცვავ, გავძარცვე, გავძარცვავ - to rob, loot
+იანვარი - January
+ვადნობ, გავადნე, გავადნობ - to melt (something)
+თებერვალი - February
+სექსი - sex
+ვაპატიმრებ, დავაპატიმრე, დავაპატიმრებ - to arrest, imprison
+ვდნები, დავდნი, დავდნები - to melt (intransitive)
+ჩვევა - habit
+ყოფილი - former
+გულკეთილი - kindhearted
+ვასამართლებ, გავასამართლე, გავასამართლებ - to put on trial
+ვიწვი, დავიწვი, დავიწვები - to burn (intransitive)
+გულწრფელი - sincere
+ქცევა - behavior
+პატიოსანი - honest
+ვაჯარიმებ, დავაჯარიმე, დავაჯარიმებ - to fine
+ყვავილობა - blooming
+უპატიოსნო - dishonest
+აგვისტო - August
+ახლო - close, near
+მართალი - right, truthful
+სექტემბერი - September
+უშუალო - immediate, direct
+ოქტომბერი - October
+ვიმუქრები, დავიმუქრე, დავიმუქრები - to threaten
+თაიგული - bouquet
+ნოემბერი - November
+ვღვრი, დავღვარე, დავღვრი - to spill
+არასწორი - incorrect
+დეკემბერი - December
+ვემუქრები, დავემუქრე, დავემუქრები - to threaten someone
+კალენდარი - calendar
+ვაიძულებ, ვაიძულე, ვაიძულებ - to force, compel
+ირიბი - indirect, oblique
+მომავალი - future
+წარსული - past
+ვაძალებ, დავაძალე, დავაძალებ - to pressure, force
+გაბრაზებული - angry
+ვეთხოვები, გამოვეთხოვე, გამოვეთხოვები - to take leave of
+გვირილა - chamomile, daisy
+შიდა - internal
+აღელვებული - excited, agitated
+დასაწყისი - beginning
+ვიცილებ, მოვიცილე, მოვიცილებ - to get rid of, remove
+დასასრული - ending
+გარე - external
+შეშინებული - frightened
+ისტორია - history, story
+კოცნა - kiss
+გაკვირვებული - surprised
+საუკუნე - century
+ვინაწილებ, გავინაწილე, გავინაწილებ - to divide among ourselves
+დაბნეული - confused
+პროფესია - profession
+ზედა - upper
+ვანაწილებ, გავანაწილე, გავანაწილებ - to distribute, allocate
+მორცხვი - shy
+საქმიანობა - activity, occupation
+ქვედა - lower
+ვიზიარებ, გავიზიარე, გავიზიარებ - to share (a view, feeling)
+კარიერა - career
+მზესუმზირა - sunflower
+შუა - middle
+დაწესებულება - institution
+ვუზიარებ, გავუზიარე, გავუზიარებ - to share with
+თავმდაბალი - humble
+ალერსი - affection, caress
+ვიხსნი, მოვიხსენი, მოვიხსნი - to take off, remove from oneself
+შემოსავალი - income
+ჭინჭარი - nettle
+ამპარტავანი - arrogant
+ვერთვები, ჩავერთე, ჩავერთვები - to get involved, join in
+გადასახადი - tax, fee
+ეჭვიანი - suspicious, jealous
+ვრთულდები, გავრთულდი, გავრთულდები - to become complicated
+ბიუჯეტი - budget
+ბაბუაწვერა - dandelion
+ნაზად - gently
+ეჭვგარეშე - unquestionable
+ვართულებ, გავართულე, გავართულებ - to complicate
+მოწყალე - merciful
+ვამარტივებ, გავამარტივე, გავამარტივებ - to simplify
+კრედიტი - credit, loan
+სასტიკი - cruel
+გადახდა - payment
+ფასდაკლება - discount
+ვუმატებ, მოვუმატე, მოვუმატებ - to increase, add to
+აბრეშუმი - silk
+შეთავაზება - offer
+ორმაგი - double
+შეთანხმება - agreement
+ვიმატებ, მოვიმატე, მოვიმატებ - to gain, increase
+გულუხვი - generous
+მიწოდება - supply, delivery
+შეკვეთა - order
+თავდაჯერებული - confident
+ვმცირდები, შევმცირდი, შევმცირდები - to decrease
+ამოცანა - task, problem
+ვალდებულება - obligation
+ვუმჯობესდები, გავუმჯობესდი, გავუმჯობესდები - to improve (intransitive)
+ბუმბული - feather
+გაბედული - bold
+ვძლიერდები, გავძლიერდი, გავძლიერდები - to become stronger
+ვეტევი, დავეტიე, დავეტევი - to fit
+მშიშარა - cowardly
+ვაძლიერებ, გავაძლიერე, გავაძლიერებ - to strengthen
+ფრთხილი - cautious
+ვსუსტდები, დავსუსტდი, დავსუსტდები - to weaken (intransitive)
+სავარჯიშო - exercise
+უგუნური - foolish
+შეფასება - assessment
+ვასუსტებ, დავასუსტე, დავასუსტებ - to weaken (transitive)
+გონიერი - intelligent, sensible
+ვფართოვდები, გავფართოვდი, გავფართოვდები - to expand
+მტრული - hostile
+ვძირავ, ჩავძირე, ჩავძირავ - to sink (something)
+გულუბრყვილო - naive
+ვაფართოებ, გავაფართოე, გავაფართოებ - to expand (something)
+სახეობა - variety, species
+გამოცდილი - experienced
+მტრობა - hostility
+ვავიწროებ, დავავიწროვე, დავავიწროებ - to narrow, oppress
+გამოუცდელი - inexperienced
+სიმბოლო - symbol
+კერძო - private
+ვაცოცხლებ, გავაცოცხლე, გავაცოცხლებ - to revive
+ნიჭიერი - talented
+ლექსიკონი - dictionary
+თმახუჭუჭა - curly-haired
+დიალოგი - dialogue
+საჯარო - public
+ვცოცხლობ, ვიცოცხლე, ვიცოცხლებ - to be alive
+აპლიკაცია - application
+ვბერდები, დავბერდი, დავბერდები - to grow old
+შრომისმოყვარე - hardworking
+საბაბი - pretext, excuse
+მონაცემი - datum, data
+ვახალგაზრდავდები, გავახალგაზრდავდი, გავახალგაზრდავდები - to become younger
+ზარმაცი - lazy
+ვეწევი, მოვწიე, მოვწევ - to smoke
+მონდომებული - determined, eager
+ვახანგრძლივებ, გავახანგრძლივე, გავახანგრძლივებ - to prolong, extend
+მუყაითი - diligent
+ვაჩქარებ, დავაჩქარე, დავაჩქარებ - to accelerate, hurry someone
+კონცერტი - concert
+კალათბურთი - basketball
+აქტიური - active
+შეჯიბრი - competition
+პასიური - passive
+ვყოვნდები, დავყოვნდი, დავყოვნდები - to be delayed
+ვათრობ, დავათვრე, დავათრობ - to intoxicate
+ენერგიული - energetic
+ჩემპიონი - champion
+ვაყოვნებ, დავაყოვნე, დავაყოვნებ - to delay
+გამარჯვება - victory
+მოქნილი - flexible, agile
+ვჩერდები, გავჩერდი, გავჩერდები - to stop (intransitive)
+მოუქნელი - inflexible, clumsy
+რელიგია - religion
+ვაჩერებ, გავაჩერე, გავაჩერებ - to stop (something)
+მოუსვენარი - restless
+არჩევნები - elections
+ვატრიალებ, დავატრიალე, დავატრიალებ - to spin, turn something
+ცრემლიანი - tearful
+პარლამენტი - parliament
+კმაყოფილი - satisfied
+განგებ - deliberately
+ვტრიალებ, ვიტრიალე, ვიტრიალებ - to spin, turn around
+სასამართლო - court
+ოფლიანი - sweaty
+უკმაყოფილო - dissatisfied
+პოლიცია - police
+ვაქანებ, გავაქანე, გავაქანებ - to swing, move rapidly
+ბედნაკლული - unfortunate
+ვქანაობ, ვიქანავე, ვიქანავებ - to swing, rock
+ძალადობა - violence
+უბედური - unhappy, unfortunate
+დანაშაული - crime
+ვირწევი, დავირწიე, დავირწევი - to sway, rock
+სისხლიანი - bloody
+მხიარული - cheerful
+ვოხრავ, ამოვიოხრე, ამოვიოხრებ - to sigh
+სევდიანი - sad
+წესრიგი - order
+დარდიანი - sorrowful
+მოვლენა - event, phenomenon
+ნერწყვი - saliva
+განვითარება - development
+ვექაჩები, მოვექაჩე, მოვექაჩები - to tug, pull at
+მსგავსება - similarity
+ოპტიმისტური - optimistic
+საჭიროება - need, necessity
+პესიმისტური - pessimistic
+ფეხისგული - sole of foot
+ემოციური - emotional
+ხასიათი - character, mood
+განწყობა - mood, attitude
+ხელისგული - palm
+ნეიტრალური - neutral
+ნება - will, permission
+ობიექტური - objective
+მწუხარება - sorrow
+სუბიექტური - subjective
+სირცხვილი - shame
+ვიხრები, დავიხარე, დავიხრები - to bend down
+მტევანი - bunch, hand
+სიამაყე - pride
+რაციონალური - rational
+პატივისცემა - respect
+ირაციონალური - irrational
+სიმართლე - truth
+ლოგიკური - logical
+არალოგიკური - illogical
+ვჩხვლეტ, ვუჩხვლიტე, ვუჩხვლეტ - to prick, poke
+საიდუმლო - secret
+ვაბნევ, დავაბნიე, დავაბნევ - to confuse, scatter
+ყურადღება - attention
+ვკაწრავ, გავკაწრე, გავკაწრავ - to scratch
+ინტერესი - interest
+ვიკაწრები, გავიკაწრე, გავიკაწრები - to get scratched
+ბარძაყი - thigh
+არჩევანი - choice
+უცოდინარი - ignorant
+ვბედავ, გავბედე, გავბედავ - to dare
+ხელით - by hand
+განათლებული - educated
+საშუალება - means, opportunity
+გაუნათლებელი - uneducated
+საზრიანი - resourceful, clever
+არასანდო - unreliable
+ერთგული - loyal, faithful
+სახსარი - joint
+წერტილი - point, dot
+სადმე - somewhere, anywhere
+ეჭვმიტანილი - suspected
+კვადრატი - square
+სამკუთხედი - triangle
+დამაჯერებელი - convincing
+ზედაპირი - surface
+დაუჯერებელი - unbelievable
+დაუჯერებლად - unbelievably
+საფუძველი - foundation, basis
+ოდესმე - ever, someday
+სრულყოფილი - perfect, complete
+დასკვნა - conclusion
+არასრულყოფილი - imperfect
+უნიკალური - unique
+მტკიცებულება - evidence
+გამოსავალი - solution, way out
+იშვიათი - rare
+ვარიანტი - option, variant
+ვჭკნები, დავჭკნი, დავჭკნები - to wilt
+სირთულე - difficulty
+ვუკრავ, დავუკარი, დავუკრავ - to play (an instrument)
+უპირატესობა - advantage, priority
+ყოველდღიური - daily, everyday
+ვყვავილობ, ვიყვავილე, ვიყვავილებ - to bloom
+ყოველკვირეული - weekly
+ვმწიფდები, დავმწიფდი, დავმწიფდები - to ripen
+ყოველთვიური - monthly
+გავლენა - influence
+ვაცხრობ, დავაცხრე, დავაცხრობ - to subdue, alleviate
+ვბაძავ, მივბაძე, მივბაძავ - to imitate
+ყოველწლიური - annual
+ფუნქცია - function
+სტრუქტურა - structure
+ვგავარ, ვგავდი, ვემგვანები - to resemble, look like
+ვინც - whoever, who
+ფორმატი - format
+ვასველებ, დავასველე, დავასველებ - to wet
+სასქესო - genital, reproductive
+შინაარსი - content
+რაც - what, that which
+ვსველდები, დავსველდი, დავსველდები - to get wet
+აზროვნება - thinking
+მიმდინარე - current, ongoing
+მეხსიერება - memory
+სადაც - where, wherever
+წინანდელი - former, previous
+ტრადიცია - tradition
+ვცემ, ვეცი, ვცემ - to beat, hit
+როცა - when
+ურთიერთობა - relationship, interaction
+სექსუალური - sexual
+მომდევნო - following, next
+მოქმედება - action, operation
+უახლოესი - nearest, closest, upcoming
+ინტიმური - intimate
+რეაქცია - reaction
+ვფეთქდები, ავფეთქდი, ავფეთქდები - to explode
+საითაც - wherever (direction)
+შორეული - distant
+სიმშვიდე - calmness
+ვაფეთქებ, ავაფეთქე, ავაფეთქებ - to blow up
+კომფორტი - comfort
+ვიღვრები, დავიღვარე, დავიღვრები - to spill (intransitive)
+სიამოვნება - pleasure
+მეგობრობა - friendship
+ვისაც - to whom, whoever
+პირდაპირი - direct, straight
+შეყვარებული - sweetheart, in love
+არაპირდაპირი - indirect
+შეყვარება - falling in love
+ცენტრალური - central
+ვიშლები, დავიშალე, დავიშლები - to fall apart, disperse
+საყვარლობა - loveliness
+ჰოდა - and so, well then
+შინაგანი - inner
+ვიკრიბები, შევიკრიბე, შევიკრიბები - to gather (intransitive)
+გარეგანი - external
+ვაღწევ, მივაღწიე, მივაღწევ - to reach, achieve
+ჩახუტება - hug
+მოფერება - caress, affection
+ვიკეცები, დავიკეცე, დავიკეცები - to fold up
+ალერსიანი - affectionate
+ვამაგრებ, დავამაგრე, დავამაგრებ - to attach, reinforce
+მივდევ, მივდიე, მივდევ - to follow, pursue
+ერთადერთი - only, sole
+ვმაგრდები, გავმაგრდი, გავმაგრდები - to harden, become firm
+ცალმხრივი - one-sided
+ვათავებ, გავათავე, გავათავებ - to finish, complete
+სიყვარულით - lovingly
+ორმხრივი - bilateral, mutual
+დამშვიდება - calming down
+ვაბინავებ, დავაბინავე, დავაბინავებ - to accommodate, house
+ვიწევი, გავიწიე, გავიწევი - to move aside
+შერიგება - reconciliation
+ვსახლდები, დავსახლდი, დავსახლდები - to settle, take up residence
+ვიძვრი, დავიძარი, დავიძვრები - to move, set off
+სამმაგი - triple
+განშორება - separation, parting
+ვძრავ, დავძარი, დავძრავ - to move (something)
+ერთჯერადი - single-use, one-time
+ვბარგდები, დავბარგდი, დავბარგდები - to pack up
+ვიძახი, დავიძახე, დავიძახებ - to call out
+მრავალჯერადი - reusable, repeated
+დაშორება - separation
+ვათავსებ, მოვათავსე, მოვათავსებ - to place, fit in
+მავნე - harmful
+ვუხმობ, მოვუხმე, მოვუხმობ - to call, summon
+მთლიანი - whole, total
+მეგობრული - friendly
+მეგობრულად - in a friendly manner
+ინდივიდუალური - individual
+ვიძირები, ჩავიძირე, ჩავიძირები - to sink
+კოლექტიური - collective
+სულაც - at all, even
+საზოგადოებრივი - public, social
+ვიხრჩობი, დავიხრჩვე, დავიხრჩობი - to drown, suffocate
+ერთობ - quite, very
+სოციალური - social
+ვახრჩობ, დავახრჩვე, დავახრჩობ - to choke, drown (someone)
+კეთილგანწყობილი - well-disposed
+ვყვინთავ, ჩავყვინთე, ჩავყვინთავ - to dive
+ფრიად - very, exceedingly
+ნაცნობური - familiar
+ვნადირობ, ვინადირე, ვინადირებ - to hunt
+ეროვნული - national
+ვთევზაობ, ვითევზავე, ვითევზავებ - to fish
+საერთაშორისო - international
+გლობალური - global
+უნივერსალური - universal
+გამართლება - justification, acquittal
+რეგიონული - regional
+ვთვრები, დავთვერი, დავთვრები - to get drunk
+გამართლებულად - justifiably
+საქალაქო - urban, municipal
+სასოფლო - rural
+მიზეზიანი - justified, having a reason
+ქალაქური - urban
+უმიზეზო - without reason
+სოფლური - rustic, rural
+ვოფლიანდები, გავოფლიანდი, გავოფლიანდები - to sweat
+სამოქალაქო - civil
+უმიზეზოდ - for no reason
+ვკანკალებ, ვიკანკალე, ვიკანკალებ - to tremble
+სამხედრო - military
+ვცახცახებ, ვიცახცახე, ვიცახცახებ - to shiver
+პოლიტიკური - political
+ვიძენ, შევიძინე, შევიძენ - to acquire
+მტკიცე - firm, strong
+ვწითლდები, გავწითლდი, გავწითლდები - to blush, turn red
+უნებურად - unintentionally
+ეკონომიკური - economic
+ვიძიებ, მოვიძიე, მოვიძიებ - to seek, search for
+გამძლე - durable, resilient
+ფინანსური - financial
+უნებლიე - involuntary
+მყიფე - fragile, brittle
+კომერციული - commercial
+ნებაყოფლობით - voluntarily
+ფაქიზი - delicate, subtle
+სამართლებრივი - legal
+ნაზი - gentle, tender
+თიხა - clay
+იურიდიული - legal, juridical
+იძულებით - forcibly
+ვიწყობ, მოვიწყვე, მოვიწყობ - to arrange for oneself
+კირი - lime
+ხრეში - gravel
+ტალახი - mud
+მკაცრი - strict, severe
+ლაფი - mud, mire
+საკანონმდებლო - legislative
+ჭუჭყი - dirt
+ნესტი - dampness
+ტენი - moisture
+იძულებითი - compulsory
+ორთქლი - steam, vapor
+მკაფიო - clear, distinct
+სითხე - liquid
+აღმასრულებელი - executive
+აირი - gas
+ცალად - singly
+დუღილი - boiling, fermentation
+იძულება - coercion
+ვიწამლები, მოვიწამლე, მოვიწამლები - to get poisoned
+ვთხზავ, შევთხზე, შევთხზავ - to compose, make up
+დნობა - melting
+ცალი - piece, individual item
+ზოგადი - general
+საგანმანათლებლო - educational
+ყინვა - frost, freezing
+ვწამლავ, მოვწამლე, მოვწამლავ - to poison
+იძულებული - compelled
+ნალექი - precipitation, sediment
+სეტყვა - hail
+აკადემიური - academic
+ქუხილი - thunder
+სამეცნიერო - scientific
+ზვავი - avalanche
+ტექნიკური - technical
+სტიქია - natural disaster, elemental force
+ვკურნავ, განვკურნე, განვკურნავ - to cure
+ვაღწერ, აღვწერე, აღვწერ - to describe
+ტექნოლოგიური - technological
+სურვილისამებრ - as desired
+მექანიკური - mechanical
+ელექტრონული - electronic
+საკუთრივ - properly, strictly speaking
+ვიბნევი, დავიბენი, დავიბნევი - to become confused
+ნაჭერი - piece, slice, fabric
+ელექტრული - electric
+თავისთავად - by itself, naturally
+ხიფათი - danger, peril
+ციფრული - digital
+დაცული - protected, secure
+ნატეხი - fragment, broken piece
+ვეჭვიანობ, ვიეჭვიანე, ვიეჭვიანებ - to be jealous
+ბუნებრივად - naturally
+ავტომატური - automatic
+ავტომატურად - automatically
+სიკეთე - kindness, goodness
+ხელოვნური - artificial
+ფიზიკური - physical
+ვაჩვევ, მივაჩვიე, მივაჩვევ - to accustom someone
+ვტრაბახობ, ვიტრაბახე, ვიტრაბახებ - to boast
+ღალატი - betrayal
+ქიმიური - chemical
+მართლაც - indeed
+ეჭვი - doubt, suspicion
+ვამაყობ, ვიამაყე, ვიამაყებ - to be proud
+შური - envy
+ტილო - canvas, cloth
+ზიზღი - disgust, hatred
+ვგიჟდები, გავგიჟდი, გავგიჟდები - to go crazy
+ჩვარი - rag
+სამედიცინო - medical
+ვაგიჟებ, გავაგიჟე, გავაგიჟებ - to drive crazy
+ვფლობ, ვფლობდი, ვიფლობ - to possess, master
+ფსიქოლოგიური - psychological
+ვცოფდები, გავცოფდი, გავცოფდები - to become furious
+საიდანღაც - from somewhere
+დარდი - sorrow, worry
+სევდა - sadness
+ფსიქიკური - mental, psychiatric
+ვწუწუნებ, ვიწუწუნე, ვიწუწუნებ - to whine, complain
+ბაფთა - bow, ribbon
+ნერვული - nervous, neural
+ვბუზღუნებ, ვიბუზღუნე, ვიბუზღუნებ - to grumble
+რატომღაც - for some reason
+უიმედო - hopeless
+სამოსი - garment, clothing
+სულიერი - spiritual
+ვბუტბუტებ, ვიბუტბუტე, ვიბუტბუტებ - to mutter
+ვუძლებ, გავუძელი, გავუძლებ - to endure, withstand
+როგორღაც - somehow
+მორალური - moral
+ვჩურჩულებ, ვიჩურჩულე, ვიჩურჩულებ - to whisper
+ვუთმობ, დავუთმე, დავუთმობ - to give way, devote
+ეთიკური - ethical
+განცდა - feeling, experience
+ვკრუსუნებ, ვიკრუსუნე, ვიკრუსუნებ - to whimper
+ჩაცმა - dressing, putting on clothes
+რელიგიური - religious
+ვღრიალებ, ვიღრიალე, ვიღრიალებ - to roar, yell
+როდესმე - sometime
+კულტურული - cultural
+ვკივივარ, ვიკივლე, ვიკივლებ - to scream
+როდიდან - since when
+ისტორიული - historical
+ვუსტვენ, დავუსტვინე, დავუსტვენ - to whistle
+ხალათი - robe
+ტრადიციული - traditional
+როდესაც - when
+პიჟამა - pajamas
+კლასიკური - classical, classic
+პანიკა - panic
+ფობია - phobia
+შოკი - shock
+რანაირი - what kind
+თანამედროვეობა - modernity
+შორტი - shorts
+ორიგინალური - original
+როგორიც - such as, the kind that
+ხალისი - cheerfulness, enthusiasm
+ავთენტური - authentic
+რომელიც - which, that
+ვემსგავსები, დავემსგავსე, დავემსგავსები - to resemble
+ნუგეში - consolation
+კრეატიული - creative
+შემოქმედებითი - creative
+მუსიკალური - musical
+სინაზე - tenderness
+სიუხვე - abundance
+ვებუტები, გავებუტე, გავებუტები - to sulk at
+თეატრალური - theatrical
+სიშორე - distance
+სიღრმე - depth
+სიგრძე - length
+სპორტული - athletic, sporting
+ვურიგდები, შევურიგდი, შევურიგდები - to reconcile with
+სიგანე - width
+სისქე - thickness
+სიდიდე - size, magnitude
+პროფესიული - professional
+ვარიგებ, შევარიგე, შევარიგებ - to reconcile (people)
+ჟილეტი - vest
+პროფესიონალური - professional
+ვაჯავრებ, გავაჯავრე, გავაჯავრებ - to tease, upset
+სიშავე - blackness
+რამდენიც - as many as
+პიჯაკი - jacket, blazer
+სიტკბო - sweetness
+ვაცინებ, გავაცინე, გავაცინებ - to make laugh
+ამასობაში - meanwhile
+ვატირებ, ვატირე, ვატირებ - to make cry
+მცირე - small, minor
+ოჯახური - familial, domestic
+ვგულშემატკივრობ, ვუგულშემატკივრე, ვუგულშემატკივრებ - to root for, support
+ის-ისაა - just about to
+საყოფაცხოვრებო - household, domestic
+ვაფურთხებ, დავაფურთხე, დავაფურთხებ - to spit on
+ჯემპრი - jumper, sweater
+ვრცელი - extensive, spacious
+სავაჭრო - commercial, trading
+მჭიდრო - tight, close, dense
+სამრეწველო - industrial
+ვესწრები, დავესწარი, დავესწრები - to attend
+საყელო - collar
+სახელო - sleeve
+იმგვარად - in that manner
+საბანკო - banking
+ამდენჯერ - this many times
+მაინცდამაინც - particularly, necessarily
+საგარეო - external, foreign
+უცილობლად - undoubtedly
+საშინაო - domestic, internal
+მივყვები, გავყევი, გავყვები - to follow, go along
+უსათუოდ - certainly, without fail
+საზღვაო - maritime
+თასმა - shoelace, strap
+საგულისხმო - noteworthy, meaningful
+გლუვი - smooth
+ვემგზავრები, გავემგზავრე, გავემგზავრები - to depart, travel
+სახმელეთო - land-based
+ქოშები - slippers
+აღსანიშნავი - noteworthy
+ჩუსტი - slipper
+საცხოვრებელი - residential, dwelling
+მეტისმეტი - excessive
+სრიალა - slippery
+მეტისმეტად - excessively
+უსარგებლო - useless
+ბოტასი - sneaker
+ვიძახებ, გამოვიძახე, გამოვიძახებ - to summon, call for
+ვუცდი, დავუცადე, დავუცდი - to wait for
+კედები - sneakers
+საზიანო - harmful, damaging
+ვიცდი, მოვიცადე, მოვიცდი - to wait a little
+საკმარისად - sufficiently
+ქვიანი - rocky, stony
+მომგებიანი - profitable, advantageous
+ვაგრძნობინებ, ვაგრძნობინე, ვაგრძნობინებ - to make someone feel
+არასაკმარისი - insufficient
+წამგებიანი - unprofitable, losing
+ხელსაყრელი - favorable, convenient
+სავსებით - completely, quite
+ვუგზავნი, გავუგზავნე, გავუგზავნი - to send to someone
+არახელსაყრელი - unfavorable
+ეფექტური - effective
+ვაცნობიერებ, გავაცნობიერე, გავაცნობიერებ - to realize, become aware of
+არაეფექტური - ineffective
+ვიაზრებ, გავიაზრე, გავიაზრებ - to comprehend, think through
+ეფექტიანი - efficient, effective
+ვვარაუდობ, ვივარაუდე, ვივარაუდებ - to suppose, estimate
+ვლოცავ, დავლოცე, დავლოცავ - to bless
+პროდუქტიული - productive
+მზიანი - sunny
+ნამდვილობა - authenticity, reality
+წარმატებული - successful
+ვმსჯელობ, ვიმსჯელე, ვიმსჯელებ - to reason, discuss
+წარუმატებელი - unsuccessful
+ვითარება - situation, circumstances
+ვიხილავ, განვიხილე, განვიხილავ - to consider, review
+ხელმისაწვდომი - accessible, affordable
+ქოლგა - umbrella
+ვარწმუნდები, დავრწმუნდი, დავრწმუნდები - to become convinced
+ვითარებითი - adverbial, circumstantial
+მიუწვდომელი - inaccessible
+მოსახერხებელი - convenient
+მოუხერხებელი - inconvenient, awkward
+განზომილება - dimension
+ცხარე - spicy, hot
+პრაქტიკული - practical
+მწარე - bitter
+ვაშუქებ, გავაშუქე, გავაშუქებ - to cover (news), illuminate
+თეორიული - theoretical
+ზომიერება - moderation
+ვიტევ, შევუტიე, შევუტევ - to attack, assault
+ოპტიმალური - optimal
+ზომიერი - moderate
+იდეალური - ideal
+მხატვრული - artistic, literary
+ზომიერად - moderately
+სტაბილური - stable
+ლიტერატურული - literary
+არასტაბილური - unstable
+ვწირავ, შევწირე, შევწირავ - to sacrifice, donate
+უსუნო - odorless
+ვარკვევ, გავარკვიე, გავარკვევ - to find out, clarify
+ნიღაბი - mask
+ერთობლივი - joint, collective
+ვერკვევი, გავერკვიე, გავერკვევი - to understand, get oriented
+ბრილიანტი - cut diamond
+მარგალიტი - pearl
+ვეღადავები, ვეღადავე, ვეღადავები - to joke with, tease (colloquial)
+ვაგვარებ, მოვაგვარე, მოვაგვარებ - to resolve, sort out
+სამკაული - jewelry
+ძვირფასეულობა - valuables, jewelry
+ერთობლივად - jointly
+უცხიმო - fat-free, lean
+ბინტი - bandage, gauze
+ცემენტი - cement
+მწიფე - ripe
+ერთგვარად - somewhat, in a way
+ტენიანობა - humidity
+ვიგონებ, მოვიგონე, მოვიგონებ - to invent, make up
+ბუნდოვანი - vague, blurry
+გაყინვა - freezing
+გალღობა - thawing, melting
+ვაყალიბებ, ჩამოვაყალიბე, ჩამოვაყალიბებ - to formulate, shape
+კონკრეტული - specific, concrete
+ცალეული - individual, separate
+ქარბუქი - blizzard
+გრიგალი - gale, storm
+სპეციფიკური - specific
+წყალდიდობა - flood
+მეწყერი - landslide
+ნაკრები - set, collection
+ვახასიათებ, დავახასიათე, დავახასიათებ - to characterize
+უმი - raw
+მიწისძვრა - earthquake
+შესაბამისი - appropriate, corresponding
+კატასტროფა - catastrophe
+კრიზისი - crisis
+საგანგებო - emergency, exceptional
+შეუსაბამო - inappropriate, incompatible
+კომპლექტი - set, kit
+გადაუდებელი - urgent, emergency
+სასწრაფო - urgent, ambulance
+ხანძარი - fire, conflagration
+აფეთქება - explosion
+ევაკუაცია - evacuation
+ვგანსაზღვრავ, განვსაზღვრე, განვსაზღვრავ - to define, determine
+თავშესაფარი - shelter, refuge
+სათანადო - proper, adequate
+მაშველი - rescuer
+გადარჩენილი - survivor, saved
+კომპლექტაცია - configuration, set of accessories
+დაკარგული - lost, missing
+ნაპოვნი - found
+არასათანადო - improper
+მძებნელი - seeker
+გაფრთხილება - warning
+სიფრთხილე - caution
+წინდახედული - prudent
+ვამუშავებ, დავამუშავე, დავამუშავებ - to process, develop
+ადეკვატური - adequate
+წინდახედულება - prudence
+საგანგაშო - alarming
+განგაში - alarm
+საშიშროება - danger
+ბუდე - nest, socket
+სახიფათო - dangerous
+ნედლი - raw, fresh
+არაადეკვატური - inadequate
+დაუცველი - unprotected, vulnerable
+დაცულობა - security, protection
+თავდაჯერებულობა - self-confidence
+თავშეკავება - restraint
+თავშეკავებული - reserved, restrained
+ვავარჯიშებ, ვავარჯიშე, ვავარჯიშებ - to train someone
+სავალდებულო - mandatory
+ბუდობა - nesting
+თავგანწირვა - self-sacrifice
+თავგანწირული - self-sacrificing
+დამოუკიდებლობა - independence
+ნაგლეჯი - scrap, torn piece
+მოდური - fashionable
+თვითმმართველობა - self-government
+ნებაყოფლობითი - voluntary
+ვაკმაყოფილებ, დავაკმაყოფილე, დავაკმაყოფილებ - to satisfy
+თვითშეფასება - self-assessment, self-esteem
+თავმოყვარეობა - self-respect
+კრუხი - brooding hen
+ამპარტავნება - arrogance
+თავმდაბლობა - humility
+მოკრძალება - modesty
+ნებადართული - permitted
+ზრდილობა - good manners
+ვკმაყოფილდები, დავკმაყოფილდი, დავკმაყოფილდები - to be satisfied
+თავაზიანობა - politeness
+უხეშობა - rudeness
+კეთილგანწყობა - goodwill
+ბოროტება - evil
+ბოროტმოქმედი - villain, criminal
+წიწილა - chick
+სადა - plain, simple
+ბოროტმოქმედება - crime, wrongdoing
+აკრძალული - forbidden
+ვეგუები, შევეგუე, შევეგუები - to get used to, accept
+სიბოროტე - evil, malice
+სამართლიანობა - justice, fairness
+უსამართლობა - injustice
+სამართლიანი - fair, just
+უსამართლო - unfair, unjust
+ლეგალური - legal
+პატიოსნება - honesty
+ბარტყი - nestling
+უპატიოსნობა - dishonesty
+გულწრფელობა - sincerity
+მატყუარობა - deceitfulness
+ერთგულება - loyalty
+არალეგალური - illegal
+ღალატიანი - treacherous
+ვეჩვევი, მივეჩვიე, მივეჩვევი - to get accustomed
+მოღალატე - traitor
+არწივი - eagle
+უნდობლობა - distrust
+უნდობელი - distrustful
+კანონიერი - lawful
+ეჭვიანობა - jealousy
+ვაღელვებ, ავაღელვე, ავაღელვებ - to upset, excite
+შურიანი - envious
+შურისძიება - revenge
+მყუდრო - cozy, quiet
+სიძულვილი - hatred
+უკანონო - unlawful
+ქორი - hawk
+სიმპათია - sympathy, liking
+თანაგრძნობა - sympathy, compassion
+თანაგრძნობით - compassionately
+თანადგომა - support, solidarity
+სიბრალული - pity
+ბრალეული - culpable, guilty
+საწყალი - poor, pitiful
+საცოდავი - pitiful, wretched
+სინანული - regret, repentance
+დანანება - regret
+ზედმეტი - extra, excessive
+მონანიება - repentance
+მიტევება - forgiveness
+პატიება - forgiveness
+ვეუფლები, დავეუფლე, დავეუფლები - to master, take possession of
+შენდობა - forgiveness
+შეწყალება - pardon, clemency
+გულისტკივილი - heartache, sorrow
+ბუ - owl
+მინიმალური - minimal
+ნაღველი - melancholy, bile
+მონატრება - longing
+ვიპყრობ, დავიპყარი, დავიპყრობ - to conquer, capture
+ნოსტალგია - nostalgia
+მარტოობა - loneliness
+მარტოხელა - single, lonely
+მაქსიმალური - maximal
+იზოლირებული - isolated
+გარიყული - ostracized
+ყვავი - crow
+მიტოვებული - abandoned
+უიმედობა - hopelessness
+იმედგაცრუება - disappointment
+საშუალო - average, middle
+იმედგაცრუებული - disappointed
+იმედიანი - hopeful
+საიმედოდ - reliably
+სასოწარკვეთა - despair
+სასოწარკვეთილი - desperate
+ყორანი - raven
+გულგატეხილი - discouraged, heartbroken
+ბედნიერად - happily
+მხიარულება - cheerfulness, merriment
+ჩაცმულობა - attire
+მხიარულად - cheerfully
+აღტაცება - delight, admiration
+აღტაცებული - delighted
+ღრმად - deeply
+აღფრთოვანება - enthusiasm, admiration
+საწყისი - initial, starting
+აღფრთოვანებული - enthusiastic, delighted
+შეგრძნება - sensation
+მგრძნობიარე - sensitive
+მგრძნობელობა - sensitivity
+უგრძნობი - insensitive
+საბოლოო - final, ultimate
+გულგრილი - indifferent
+გულგრილობა - indifference
+დაინტერესებული - interested
+ცნობისმოყვარე - curious
+ცნობისმოყვარეობა - curiosity
+წინასწარი - preliminary
+ცნობისმოყვარეობით - curiously
+მოწყენილობა - boredom, sadness
+მოსასხამი - cloak, cape
+მოწყენა - boredom, missing
+სიწყნარე - quietness
+სიმყუდროვე - coziness
+ვაფერხებ, შევაფერხე, შევაფერხებ - to hinder, delay
+მოსვენება - rest, peace
+მოუსვენრობა - restlessness
+დეტალური - detailed
+ნერვიულობა - nervousness
+შეშფოთება - concern, anxiety
+აღელვება - excitement, agitation
+შიშიანი - fearful
+საშინელი - terrible, horrible
+ამომწურავი - exhaustive, comprehensive
+საშინლად - terribly
+საშინელება - horror
+გედი - swan
+საზარელი - horrifying
+საზარლად - horribly
+შემზარავი - horrifying
+უხეშად - rudely, roughly
+შემაშფოთებელი - disturbing
+სრულფასოვანი - full-fledged, adequate
+შემაშინებელი - frightening
+პანიკური - panicky
+შოკირებული - shocked
+შეზღუდული - limited
+გაკვირვება - surprise
+გაოცება - amazement
+გაოცებული - amazed
+გასაკვირი - surprising
+საკვირველი - astonishing
+მოულოდნელობა - unexpectedness
+უცნაურობა - strangeness
+შეუზღუდავი - unlimited
+უცნაურად - strangely
+საინტერესოდ - interestingly
+უხალისო - listless
+ხალისიანი - cheerful, enthusiastic
+აღელვებით - excitedly
+საცურაო - swimming-related, swimsuit
+თანაბარი - equal
+ვუკავშირებ, დავუკავშირე, დავუკავშირებ - to associate with, connect to
+მორცხვობა - shyness
+სამარცხვინო - shameful
+სამწუხარო - regrettable, sad
+სასიხარულო - joyful, welcome
+ეჭვით - doubtfully, with suspicion
+არათანაბარი - unequal, uneven
+სანუგეშო - comforting
+ვუკრძალავ, ავუკრძალე, ავუკრძალავ - to forbid someone
+დამამშვიდებელი - soothing, sedative
+მშვიდობიანი - peaceful
+მშვიდობიანად - peacefully
+მშვიდობისმყოფელი - peacekeeper
+თანაბარუფლებიანი - having equal rights
+სულიერად - spiritually
+ფსიქიკა - psyche
+ემპათია - empathy
+ემპათიური - empathetic
+ტოლერანტობა - tolerance
+ბიუსტჰალტერი - bra
+ტოლერანტული - tolerant
+შეუწყნარებელი - intolerant
+განსაკუთრებულად - exceptionally
+შეუწყნარებლობა - intolerance
+შემწყნარებლობა - tolerance
+საათობრივი - hourly
+პატივსაცემი - respectable
+ღამურა - bat
+საპატიო - honorable, excusable
+პატივმოყვარე - ambitious, vain
+ამბიცია - ambition
+სხვადასხვა - various, different
+ამბიციური - ambitious
+სქესობრივი - sexual
+ვაუქმებ, გავაუქმე, გავაუქმებ - to cancel, abolish
+გაბედულება - courage
+სიმამაცე - bravery
+ვაჟკაცობა - courage, manliness
+უხმოდ - silently
+სიმხდალე - cowardice
+ზღარბი - hedgehog
+მრავალფეროვანი - diverse
+სიფაქიზე - delicacy
+ვაინსტალირებ, დავაინსტალირე, დავაინსტალირებ - to install
+სიმკაცრე - strictness, severity
+სისასტიკე - cruelty
+საცვალი - underwear
+მოწყალება - mercy, charity
+ქველმოქმედება - charity
+ქველმოქმედი - philanthropist
+შემოწირულობა - donation
+ვტესტავ, დავტესტე, დავტესტავ - to test
+ციყვი - squirrel
+ხელგაშლილი - generous
+სიძუნწე - stinginess
+სიჭარბე - excess
+შერეული - mixed
+სიმცირე - scarcity, smallness
+მრავალფეროვნება - diversity
+ვარეგისტრირებ, დავარეგისტრირე, დავარეგისტრირებ - to register
+ერთფეროვნება - monotony
+სიახლოვე - proximity, intimacy
+ვირთხა - rat
+ვრეგისტრირდები, დავრეგისტრირდი, დავრეგისტრირდები - to register oneself
+ჰალსტუხი - tie
+აშკარა - obvious, evident
+სიძლიერე - strength
+ზაზუნა - hamster
+სიმტკიცე - firmness
+სიმყარე - solidity, stability
+ვამონტაჟებ, დავამონტაჟე, დავამონტაჟებ - to install, edit (video)
+სირბილე - softness
+სიმსუბუქე - lightness
+სიმძიმე - heaviness, severity
+ცხადად - clearly
+სიწითლე - redness
+სითეთრე - whiteness
+სისუფთავე - cleanliness
+ვარემონტებ, ვარემონტე, ვარემონტებ - to renovate, repair
+ზებრა - zebra
+სიბინძურე - dirtiness
+სიმშრალე - dryness
+ცხადი - evident, clear
+სინესტე - dampness
+უზარმაზარი - enormous
+სისველე - wetness
+სიგრილე - coolness
+სიცხარე - spiciness, sharpness
+სიმწარე - bitterness
+სიმჟავე - acidity
+ჟირაფი - giraffe
+გიგანტური - gigantic
+სიხშირე - frequency
+სისწრაფე - speed, quickness
+სისწორე - correctness
+კაპიუშონი - hood
+უმნიშვნელო - insignificant, negligible
+ვაღადგენ, აღვადგინე, აღვადგენ - to restore
+ვანგრევ, დავანგრიე, დავანგრევ - to demolish, destroy
+მსხვილი - large, coarse
+ვინგრევი, დავინგრიე, დავინგრევი - to collapse
+აქლემი - camel
+ვნადგურდები, გავნადგურდი, გავნადგურდები - to be destroyed
+მოსაცმელი - outerwear
+ირემი - deer
+ვანადგურებ, გავანადგურე, გავანადგურებ - to destroy
+ვერტიკალური - vertical
+ტურა - jackal
+ჰორიზონტალური - horizontal
+ვაღიზიანებ, გავაღიზიანე, გავაღიზიანებ - to irritate
+დახრილი - inclined, tilted
+ვღიზიანდები, გავღიზიანდი, გავღიზიანდები - to become irritated
+გამჭვირვალე - transparent
+გაუმჭვირვალე - opaque
+ვამართლებ, გავამართლე, გავამართლებ - to justify, acquit
+შესაკრავი - fastener
+მბზინავი - shiny
+ამდენი - this much, so many
+მქრქალი - matte, dull
+კუ - turtle, tortoise
+იმდენი - that much, so many
+ვაკავებ, დავაკავე, დავაკავებ - to occupy, detain
+ხვლიკი - lizard
+ვიკავებ, შევიკავე, შევიკავებ - to restrain myself, hold back
+წებოვანი - sticky
+ნიანგი - crocodile
+ვიზღუდები, შევიზღუდე, შევიზღუდები - to restrict oneself
+სანდალი - sandal
+კალია - grasshopper, locust
+მტვრიანი - dusty
+ვემალები, დავემალე, დავემალები - to hide from
+ტალახიანი - muddy
+ხოჭო - beetle
+ქვიშიანი - sandy
+ნაწილობრივი - partial
+სამჯერ - three times
+ვაყოლებ, გავაყოლე, გავაყოლებ - to send along, accompany with
+ოთხჯერ - four times
+ტენიანი - humid, moist
+ვაკითხავ, მივაკითხე, მივაკითხავ - to go to see, pick up
+ხუთჯერ - five times
+ნესტიანი - damp
+რწყილი - flea
+ვეხვეწები, შევეხვეწე, შევეხვეწები - to beg, plead
+ტილი - louse
+ვემუდარები, შევემუდარე, შევემუდარები - to implore
+წვიმიანი - rainy
+ტკიპა - tick
+დღემდე - until today
+ვლოცულობ, ვილოცე, ვილოცებ - to pray
+თოვლიანი - snowy
+ქარიანი - windy
+აქამდე - until now, up to here
+ვწყევლი, დავწყევლე, დავწყევლი - to curse
+ჭია - worm
+საჩრდილობელი - shade, sunshade
+იქამდე - up to there, until then
+ღრუბლიანი - cloudy
+ვაგინებ, შევაგინე, შევაგინებ - to swear at, insult
+ნისლიანი - foggy
+ლოქო - catfish
+მოღრუბლული - overcast
+საწვიმარი - raincoat
+ვეწინააღმდეგები, შევეწინააღმდეგე, შევეწინააღმდეგები - to oppose, resist
+იმიტომ - for that reason, because
+ვუპირისპირდები, დავუპირისპირდი, დავუპირისპირდები - to confront
+ვეშაპი - whale
+წყალგამძლე - water-resistant
+მარილიანი - salty
+ვიგერიებ, მოვიგერიე, მოვიგერიებ - to repel, fend off
+უმარილო - unsalted
+უგემური - tasteless
+გამძლეობა - durability, endurance
+გემოვნებიანი - tasteful
+სურნელოვანი - fragrant
+დამცავი - protective, protector
+სახვევი - bandage
+ცხიმიანი - fatty, greasy
+თათი - paw
+ჩლიქი - hoof
+უმწიფარი - unripe, immature
+ბატონი - gentleman, Mr., master
+რქა - horn
+ჯამში - in total
+ახალდაბადებული - newborn
+სიბერე - old age
+ეშვი - fang, tusk
+მოხარშული - boiled, cooked
+პორტმონე - wallet
+შემწვარი - fried, roasted
+გამომცხვარი - baked
+ხელჩანთა - handbag
+ფაფარი - mane
+დედობა - motherhood
+მამობა - fatherhood
+გაყინული - frozen
+ჯიში - breed, variety
+გამდნარი - melted
+შებოლილი - smoked
+ჩასადები - case, holder
+სიძე - son-in-law, bridegroom
+რძალი - daughter-in-law, bride
+გამხმარი - dried
+მაზლი - husband's brother
+მული - husband's sister
+ვაპრავებ, გავაპრავე, გავაპრავებ - to justify (colloquial)
+ტყუპი - twin
+ძველებური - old-fashioned
+ობოლი - orphan
+ქვრივი - widow, widower
+სრულად - fully
+ელეგანტური - elegant
+უხვად - abundantly
+ნეფე - groom
+ნახირი - herd (cattle)
+მდიდრული - luxurious
+ნათლია - godparent
+იაფფასიანი - cheap, low-priced
+ფარა - flock, herd
+ძვირფასი - precious, dear
+ხროვა - pack, mob
+გროვა - pile, heap
+მოხერხებული - convenient, dexterous
+შევარდენი - falcon
+მოწესრიგებული - orderly, organized
+ჯოგი - herd
+უწესრიგო - disorderly
+ერთობა - unity
+მოშვებული - loose, relaxed
+დაძაბული - tense
+მჭიდროდ - tightly, closely
+ეთნოსი - ethnic group
+დროული - timely
+გულითადად - cordially
+ნადირი - wild animal, game
+უდროოდ - untimely
+გულწრფელად - sincerely
+პატიოსნად - honestly
+თავაზიანად - politely
+თუთიყუში - parrot
+მტკიცედ - firmly
+დაბეჯითებით - insistently, confidently
+ფარშევანგი - peacock
+დარწმუნებით - with certainty
+მოხელე - official, civil servant
+ანკესი - fishing rod
+სიფრთხილით - cautiously
+პინგვინი - penguin
+სიამოვნებით - gladly, with pleasure
+უხალისოდ - reluctantly, listlessly
+მარად - eternally
+უჩუმრად - quietly, secretly
+მუდამ - always
+ფარულად - secretly
+მეწაღე - shoemaker
+აშკარად - clearly, obviously
+მებაღე - gardener
+გლეხი - peasant, farmer
+მეურნე - farmer, manager of a household
+გამოკვეთილად - distinctly, emphatically
+სამსახურებრივი - official, work-related
+დარაჯი - guard, watchman
+შესამჩნევად - noticeably
+საოჯახო - household, family-related
+შესამჩნევი - noticeable
+შეუმჩნევლად - unnoticed, inconspicuously
+შემთხვევითი - random, accidental
+შემდგომ - subsequently
+ძიძა - nanny
+შემდგომი - subsequent
+სამშენებლო - construction-related
+მოლარე - cashier
+დამატებით - additionally
+სატრანსპორტო - transport-related
+დილერი - dealer
+სხვაგვარად - otherwise, differently
+აგენტი - agent
+საკომუნიკაციო - communication-related
+სხვანაირად - differently
+სხვანაირი - different kind
+პენსია - pension
+სადაზღვევო - insurance-related
+ერთნაირი - identical, alike
+საგადასახადო - tax-related
+ერთგვარი - a kind of, somewhat uniform
+ამგვარი - of this kind
+იმგვარი - of that kind
+პოეტი - poet
+საჰაერო - aerial, air-related
+სასაზღვრო - border-related
+რამდენად - how much, to what extent
+რამდენჯერ - how many times
+რამდენიმეჯერ - several times
+არაერთხელ - more than once
+არაერთი - more than one, numerous
+ტარაკანი - cockroach
+მეკარე - goalkeeper
+მრავალჯერ - many times
+მცველი - defender, guard
+მსაჯი - referee, judge
+იშვიათობა - rarity
+კრაზანა - wasp
+დღეიდან - from today
+მომხრე - supporter, proponent
+მოწმე - witness
+ლოკოკინა - snail
+იმავდროულად - simultaneously
+ერთდროულად - at the same time
+ქურდი - thief
+ყაჩაღი - robber
+ზვიგენი - shark
+ამისთვის - for this
+ტყვე - captive, prisoner
+დელფინი - dolphin
+მაშასადამე - consequently, therefore
+რვაფეხა - octopus
+შესაბამისად - accordingly
+ელჩი - ambassador
+ამასთან - moreover, alongside this
+მერი - mayor
+ამრიგად - thus, consequently
+ლიდერი - leader
+თითქოსდა - supposedly, as though
+ბრჭყალი - claw
+ადამიანობა - humanity, humaneness
+კაცობრიობა - humankind
+ბერი - monk
+ქალბატონი - lady, madam
+თითოეულად - individually, one by one
+ბავშვობა - childhood
+ახალგაზრდობა - youth
+სიყმაწვილე - adolescence, youth
+საშუალოდ - on average
+ჩვილობა - infancy
+შთამომავალი - descendant
+მინიმუმ - at least, minimum
+წინაპარი - ancestor
+ნისკარტი - beak
+შთამომავლობა - posterity, offspring
+მაქსიმუმ - at most, maximum
+წარმოშობა - origin
+ნათესაობა - kinship
+მეტწილად - mostly
+ეშმაკი - devil
+დედინაცვალი - stepmother
+დემონი - demon
+უმეტესად - mostly, predominantly
+მამინაცვალი - stepfather
+სული - soul, spirit
+დედამთილი - husband's mother
+მთლიანობაში - overall
+მამამთილი - husband's father
+სამაშველო - rescue-related
+სიდედრი - wife's mother
+ჯიშიანი - purebred
+ყოველმხრივ - in every respect
+სიმამრი - wife's father
+ჯუჯა - dwarf
+საძიებო - search-related
+გამაფრთხილებელი - warning-related
+ერთიანად - all together, completely
+შინაური - domestic, familiar
+მითი - myth
+იგავი - fable, parable
+ცალ-ცალკე - separately
+დედმამიშვილი - sibling
+ანდაზა - proverb
+გარეული - wild
+ნაბიჯ-ნაბიჯ - step by step
+იუმორი - humor
+მტაცებელი - predator, predatory
+ქორწილი - wedding
+ქორწინება - marriage
+ირონია - irony
+განქორწინება - divorce
+სატირა - satire
+ბალახისმჭამელი - herbivore
+ნიშნობა - engagement
+პოეზია - poetry
+პატარძალი - bride
+ლექსი - poem
+პროზა - prose
+მეჯვარე - wedding witness, best man
+რომანი - novel, romance
+ნათლობა - baptism
+ნოველა - novella
+ნათლული - godchild
+ნაცნობობა - acquaintance
+წუთიერად - momentarily
+თანატოლი - peer, of the same age
+ამხანაგი - comrade, companion
+ხანმოკლედ - briefly
+თანამოაზრე - like-minded person
+გაზეთი - newspaper
+თანამებრძოლი - fellow fighter
+თანამგზავრი - fellow traveler
+ხანგრძლივად - for a long time
+თანაკლასელი - classmate
+თანაკურსელი - fellow student
+აბზაცი - paragraph
+ხანმოკლე - short-lived, brief
+თანამშრომლობა - cooperation
+თანაცხოვრება - coexistence, living together
+ხანგრძლივი - long-lasting
+თანასწორობა - equality
+სოლიდარობა - solidarity
+მომენტალური - instantaneous
+ერთიანობა - unity, wholeness
+მყისიერი - instantaneous
+ნაცვალსახელი - pronoun
+მყისიერად - instantly
+ეროვნება - nationality
+ციტატა - quotation
+ნადავლი - prey, spoils
+დროულად - on time
+ეთნიკურობა - ethnicity
+მოქალაქეობა - citizenship
+ცნობა - notice, information
+უცხოელი - foreigner
+ემიგრანტი - emigrant
+აღწერა - description
+იმიგრანტი - immigrant
+ნადირობა - hunting
+მიგრანტი - migrant
+გვიანდელი - late, later
+ლტოლვილი - refugee
+დევნილი - displaced person
+ადრეული - early
+მოსახლე - resident
+თევზაობა - fishing
+მცხოვრები - inhabitant
+კამათი - argument
+მაშინდელი - of that time
+მემკვიდრე - heir
+ჩხუბი - quarrel
+მეთევზეობა - fishing industry
+მემკვიდრეობა - inheritance, heritage
+დავა - dispute
+დღევანდელი - today's, current
+მესაკუთრე - owner
+მფლობელი - owner, holder
+გუშინდელი - yesterday's
+დამქირავებელი - employer, renter
+დამსაქმებელი - employer
+დასაქმებული - employee
+ხვალინდელი - tomorrow's
+უმუშევარი - unemployed person
+უარი - refusal
+უმუშევრობა - unemployment
+უწინდელი - earlier, former
+მოხალისე - volunteer
+წარსულში - in the past
+მდივანი - secretary
+ადმინისტრატორი - administrator
+ბუღალტერი - accountant
+ფიცი - oath
+სამომავლო - future, prospective
+სატყუარა - bait
+ეკონომისტი - economist
+აღთქმა - vow, covenant
+ფინანსისტი - financier
+ფიცარი - plank, board
+სამუდამოდ - forever
+მარკეტოლოგი - marketer
+ხაფანგი - trap
+დიზაინერი - designer
+მარადიული - eternal
+არქიტექტორი - architect
+თხოვნა - request
+მშენებელი - builder
+ხელოსანი - craftsman, repairman
+დურგალი - carpenter
+მჭედელი - blacksmith
+მკერავი - tailor
+მუდმივი - permanent, constant
+ბრალი - blame, guilt
+ფერმერი - farmer
+უწყვეტი - continuous
+მწყემსი - shepherd
+უწყვეტად - continuously
+მეთევზე - fisherman
+მონადირე - hunter
+განუწყვეტლივ - incessantly
+ვითარცა - as, like (literary)
+მეხანძრე - firefighter
+შეტევა - attack, offensive
+მესაზღვრე - border guard
+ბრძოლა - fight, battle
+მეზღვაური - sailor
+მფრინავი - pilot
+ალყა - siege
+კაპიტანი - captain
+მემანქანე - locomotive driver
+მექანიკოსი - mechanic
+ელექტრიკოსი - electrician
+სანტექნიკოსი - plumber
+აქცია - rally, promotion, share
+დამლაგებელი - cleaner
+მომვლელი - caregiver
+მომწოდებელი - supplier
+ამბოხი - revolt
+მომსახურე - attendant
+კონსულტანტი - consultant
+ტერორი - terror
+დისტრიბუტორი - distributor
+ბროკერი - broker
+ინვესტორი - investor
+პენსიონერი - pensioner
+რეპორტიორი - reporter
+რედაქტორი - editor
+გამომცემელი - publisher
+მთარგმნელი - translator
+თარჯიმანი - interpreter
+ფოტოგრაფი - photographer
+ოპერატორი - operator, camera operator
+რეჟისორი - director (film, theater)
+პროდიუსერი - producer
+კომპოზიტორი - composer
+ნორმა - norm, standard
+მოცეკვავე - dancer
+მოქანდაკე - sculptor
+შემოქმედი - creator, artist
+მეცნიერი - scientist
+მკვლევარი - researcher
+მათემატიკოსი - mathematician
+ფიზიკოსი - physicist
+ქიმიკოსი - chemist
+ბიოლოგი - biologist
+ფილოსოფოსი - philosopher
+რეჟიმი - regime, mode
+ისტორიკოსი - historian
+არქეოლოგი - archaeologist
+ფსიქოლოგი - psychologist
+მერია - city hall, municipal government
+ქირურგი - surgeon
+სტომატოლოგი - dentist
+უწყება - agency, department
+ვეტერინარი - veterinarian
+მწვრთნელი - coach, trainer
+მორბენალი - runner
+ფონდი - fund, foundation
+მოჭიდავე - wrestler
+მოკრივე - boxer
+თავდამსხმელი - striker, attacker
+საბჭო - council, board
+პარტია - party
+გულშემატკივარი - fan, supporter
+მაყურებელი - viewer, spectator
+მსმენელი - listener
+მკითხველი - reader
+მომხსენებელი - speaker, presenter
+მოსაუბრე - interlocutor, speaker
+მოწინააღმდეგე - opponent
+მხარდამჭერი - supporter
+მიმდევარი - follower, adherent
+ბრალდებული - accused person
+დამნაშავე - guilty person, criminal
+დაზარალებული - victim, injured party
+მსხვერპლი - victim, sacrifice
+მოძალადე - abuser, aggressor
+მკვლელი - murderer
+საელჩო - embassy
+თაღლითი - fraudster, swindler
+მატყუარა - liar
+პატიმარი - prisoner
+პროკურორი - prosecutor
+გამომძიებელი - investigator
+დეტექტივი - detective
+დიპლომატი - diplomat
+კონსული - consul
+დეპუტატი - deputy, member of parliament
+გუბერნატორი - governor
+გილდია - guild
+პრემიერი - prime minister
+მონარქი - monarch
+სფერო - sphere, field
+მბრძანებელი - ruler
+მმართველი - ruler, manager
+მეთაური - commander
+გენერალი - general
+ოფიცერი - officer
+მეომარი - warrior
+მებრძოლი - fighter
+ნაყოფი - fruit, result
+მღვდელი - priest
+უთო - iron (for clothes)
+მონაზონი - nun, monk
+საკიდი - hanger, hook
+კაუჭი - hook
+მორწმუნე - believer
+ანჯამა - hinge
+ზარი - bell, call
+ზღუდე - barrier, enclosure
+ურწმუნო - unbeliever
+ღობე - fence
+ბოძი - pole, post
+სვეტი - column, pillar
+ათეისტი - atheist
+მარაგი - stock, reserve
+ქრისტიანი - Christian
+მუსლიმი - Muslim
+კოშკი - tower
+იუდეველი - Jew, adherent of Judaism
+მარანი - wine cellar
+სხვენი - attic
+ტერასა - terrace
+ბუდისტი - Buddhist
+წმინდანი - saint
+რაფა - sill
+ფილა - tile, slab
+აქტივი - asset
+ფუნჯი - paintbrush
+ვალუტა - currency
+ხრახნი - screw
+ლარი - lari
+ქანჩი - nut (hardware)
+ბურღი - drill
+ცული - axe
+ნიჩაბი - shovel
+მოჩვენება - ghost, apparition
+დოლარი - dollar
+თოხი - hoe
+ფოცხი - rake
+ურჩხული - monster
+ევრო - euro
+გიგანტი - giant
+რუბლი - ruble
+საზომი - measuring instrument
+ლენტი - tape, ribbon
+წებო - glue
+სკოჩი - adhesive tape
+ზღაპარი - fairy tale
+ნაღდი - cash, genuine
+მილი - pipe, tube
+ონკანი - tap, faucet
+ლეგენდა - legend
+უნაღდო - cashless
+ნიჟარა - sink, shell
+შხაპი - shower
+ხურდა - change (money)
+როზეტი - electrical outlet
+გამოცანა - riddle
+ხუმრობა - joke
+ბირჟა - exchange, stock market
+ანეკდოტი - anecdote, joke
+ძაბვა - voltage
+წრედი - circuit
+სარკაზმი - sarcasm
+პულტი - remote control, control panel
+ტარიფი - tariff, rate
+მოთხრობა - short story
+სადენი - wire, cable
+მოდემი - modem
+პრემია - bonus, award
+იარაღი - weapon, tool
+მოტორი - motor
+ჟურნალი - magazine, journal
+ტუმბო - pump
+ფილტრი - filter
+გამოცემა - publication, edition
+გრანტი - grant
+პედალი - pedal
+საჭე - steering wheel, rudder
+ჟურნალისტიკა - journalism
+დისკი - disc, wheel rim
+ღერძი - axle, axis
+სტრიქონი - line of text
+კაპოტი - car hood
+სალონი - salon, car interior
+თავფურცელი - title page
+სათაური - title, heading
+გარაჟი - garage
+ქვესათაური - subtitle, subheading
+დიზელი - diesel
+შესავალი - introduction
+წინასიტყვაობა - foreword
+ბოლოსიტყვაობა - afterword
+სავალი - roadway, moving part
+სარჩევი - table of contents
+შეჯამება - summary
+ბრუნვა - turnover, rotation
+რეზიუმე - summary, CV
+ტრასა - highway, track
+მიმოხილვა - review, overview
+რელსი - rail
+ვაგონი - railway carriage
+საბაჟო - customs
+რეისი - flight, scheduled trip
+ფრენა - flight
+განცხადება - announcement, statement
+საცალო - retail
+აფრენა - takeoff
+განმარტება - explanation, definition
+ბორტი - board, side of a vessel
+დახასიათება - characterization
+შეძენა - acquisition, purchase
+შენიშვნა - remark, note
+კომენტარი - comment
+გიდი - guide
+განხილვა - discussion, consideration
+დისკუსია - discussion
+დებატები - debate
+ტვირთი - cargo, load
+სუფრა - tablecloth, feast, banquet
+თამადა - toastmaster
+კონფლიქტი - conflict
+დაპირისპირება - confrontation
+ჯამი - bowl, total
+უთანხმოება - disagreement
+ბრენდი - brand
+სათლი - bucket
+საცერი - sieve
+საწური - strainer, press
+კომპრომისი - compromise
+მარკა - brand, stamp
+სახეხი - grater
+დაფა - board, plaque
+კონსესუსი - consensus
+ლოგო - logo
+თანხმობა - consent, agreement
+მწვადი - grilled meat, shashlik
+ქაბაბი - kebab
+მოლაპარაკება - negotiation
+გარიგება - deal, transaction
+საცივი - walnut sauce dish
+ფხალი - Georgian vegetable and walnut dish
+დაპირება - promise
+აჯიკა - spicy pepper paste
+ტყლაპი - fruit leather
+პოლისი - insurance policy
+ღომი - cornmeal porridge
+მჭადი - cornbread
+მოწოდება - call, appeal
+ცომი - dough
+მიმართვა - address, appeal
+ლავაში - flatbread
+შვრია - oats
+ვედრება - plea
+საჩივარი - complaint
+ფაფა - porridge
+სარჩელი - lawsuit, claim
+ოსპი - lentil
+პრეტენზია - claim, complaint
+ბოლოკი - radish
+გოგრა - pumpkin
+პასუხისმგებელი - responsible person, responsible
+ანკეტა - questionnaire
+ყაბაყი - zucchini
+ბრალდება - accusation, charge
+ქინძი - coriander, cilantro
+კამა - dill
+რეჰანი - basil
+განაჩენი - verdict, sentence
+პიტნა - mint
+სასჯელი - punishment, sentence
+ვანილი - vanilla
+დაკავება - detention, arrest
+არქივი - archive
+ძმარი - vinegar
+მდოგვი - mustard
+პატიმრობა - imprisonment
+ასლი - copy
+კაკაო - cocoa
+ციხესიმაგრე - fortress
+ნაღები - cream
+ნიმუში - sample, model
+შრატი - whey, serum
+თავდაცვა - defense
+ძეხვი - sausage
+სოსისი - sausage, frankfurter
+თავდასხმა - attack
+ჩარჩო - frame, framework
+ლორი - ham
+ბეკონი - bacon
+ქონი - fat, lard
+ხბო - calf
+გოჭი - piglet
+შეტაკება - clash
+აჯანყება - uprising
+ნაწერი - written text
+რევოლუცია - revolution
+კივი - kiwi
+პროტესტი - protest
+ლეღვი - fig
+ხურმა - persimmon
+დემონსტრაცია - demonstration
+ბაზა - base, database
+კომში - quince
+ალუჩა - cherry plum
+ბალი - sweet cherry
+ჟოლო - raspberry
+მოცვი - blueberry
+გაფიცვა - strike
+ცხრილი - table, schedule
+კენკრა - berry
+შიმშილობა - hunger strike, fasting
+ჩირი - dried fruit
+ნუში - almond
+მიტინგი - rally
+წაბლი - chestnut
+სქემა - scheme, diagram
+სეზამი - sesame
+აგრესია - aggression
+ვისკი - whisky
+ტერორიზმი - terrorism
+ოკუპაცია - occupation
+სუნამო - perfume
+მადა - appetite
+კვება - nutrition, feeding
+დიეტა - diet
+დემოკრატია - democracy
+სერია - series
+ცილა - protein
+დიქტატურა - dictatorship
+ეტაპი - stage
+ცხიმი - fat
+ბოჭკო - fiber
+მონარქია - monarchy
+ფაზა - phase
+რესპუბლიკა - republic
+სტადია - stage
+იმპერია - empire
+ციკლი - cycle
+შარდი - urine
+ვერსია - version
+ბუშტი - bladder, balloon, bubble
+კონსტიტუცია - constitution
+ვენა - vein
+კანონმდებლობა - legislation
+რელიზი - release
+პულსი - pulse
+დადგენილება - decree, resolution
+ბრძანება - order, command
+განკარგულება - directive, order
+ატომი - atom
+რეგულაცია - regulation
+უჯრედი - cell
+სტანდარტი - standard
+დებულება - provision, regulation
+აცრა - vaccination
+ინსტრუქცია - instruction
+მალამო - ointment
+კრემი - cream
+სიროფი - syrup
+პრინციპი - principle
+ვადა - deadline, term
+დოზა - dose
+კრიტერიუმი - criterion
+რეფორმა - reform
+ანთება - inflammation
+მმართველობა - governance, rule
+ქავილი - itching
+ადმინისტრაცია - administration
+საკრებულო - municipal council
+მუნიციპალიტეტი - municipality
+დიარეა - diarrhea
+სამინისტრო - ministry
+ასთმა - asthma
+დეპარტამენტი - department
+კიბო - cancer, crayfish
+განყოფილება - department, section
+ფილიალი - branch
+ზრდა - growth, increase
+შფოთვა - anxiety
+სტრესი - stress
+კლება - decrease
+კომიტეტი - committee
+გონება - mind, consciousness
+კომისია - commission
+მატება - increase
+უგონო - unconscious
+ჭკუა - intelligence, sense
+განსჯა - judgment, reasoning
+აღქმა - perception
+კოალიცია - coalition
+ოპოზიცია - opposition
+ამომრჩეველი - voter
+კანდიდატი - candidate
+კანდიდატურა - candidacy
+კენჭისყრა - voting, ballot
+კვლევა - research
+ცდა - attempt, experiment
+ცოდვა - sin
+უფლებამოსილება - authority, powers
+უფლებადამცველი - human rights defender
+ნიჭი - talent
+სახელისუფლებო - governmental
+ოსტატი - master, craftsman
+ხელისუფლება - authorities, government
+ძალაუფლება - power, authority
+გავლენიანი - influential
+თეორია - theory
+თავმჯდომარე - chairperson
+ლექცია - lecture
+მოადგილე - deputy
+მრჩეველი - advisor
+ურთიერთშეთანხმებით - by mutual agreement
+მერხი - school desk
+საკონსულო - consulate
+ცარცი - chalk
+დიპლომატია - diplomacy
+ხედვა - vision, viewpoint
+მუნიციპალური - municipal
+საარჩევნო - electoral
+თანამეგობრობა - commonwealth, fellowship
+ალიანსი - alliance
+გაერთიანება - union, association
+მისია - mission
+ფიზიკა - physics
+ქიმია - chemistry
+ასოციაცია - association
+პროფკავშირი - trade union
+საერთოობა - commonality
+სექტორი - sector
+ინდუსტრია - industry
+კილო - kilo, dialect, tone
+მრეწველობა - industry
+ბგერა - sound
+მეურნეობა - farming, economy
+აგრარული - agrarian
+ზეპირი - oral
+სავარგული - agricultural land
+ზმნა - verb
+მიწათმოქმედება - agriculture, cultivation
+მოსავალი - harvest, crop
+სქესი - sex, gender
+პროდუქცია - production, products
+მტვერსასრუტი - vacuum cleaner
+წარმოება - production
+მწარმოებელი - producer, manufacturer
+საწმენდი - cleaning agent, cleaning cloth
+სარეცხაო - laundry
+საშრობი - dryer
+წარმადობა - productivity, throughput
+ბოქლომი - padlock
+სახელური - handle
+მომხმარებლობა - consumerism
+მომარაგება - provisioning, supply
+საძირკველი - foundation
+ანბანი - alphabet
+ნედლეული - raw material
+ნაგებობა - structure, construction
+კორპუსი - apartment block, body, casing
+რესურსი - resource
+ბეჭდვა - printing
+სასახლე - palace
+სტამბა - printing house
+სარდაფი - basement, cellar
+რეზერვი - reserve
+ბიბლია - Bible
+სიმდიდრე - wealth
+ვერანდა - veranda
+ყურანი - Quran
+ლოცვა - prayer
+სიღარიბე - poverty
+წირვა - liturgy, mass
+კაპიტალი - capital, assets
+პარკეტი - parquet flooring
+რწმენა - faith, belief
+შპალერი - wallpaper
+საღებავი - paint, dye
+წმინდა - holy, pure
+ლურსმანი - nail (metal)
+ჭანჭიკი - bolt
+ხატი - icon
+ჯვარი - cross
+მეჩეთი - mosque
+სახრახნისი - screwdriver
+დღეობა - feast day, celebration
+კუპიურა - banknote
+მარხვა - fasting
+იზოლაცია - insulation, isolation
+შობა - Christmas, birth
+საიზოლაციო - insulating
+საერო - secular
+საშხაპე - shower
+გამათბობელი - heater
+კონდიციონერი - air conditioner
+ისლამი - Islam
+ვენტილატორი - fan
+ფინანსები - finances
+ვენტილაცია - ventilation
+რადიატორი - radiator
+ჩამრთველი - switch
+გამომრთველი - switch, circuit breaker
+შტეფსელი - plug
+გაყვანილობა - wiring
+გენერატორი - generator
+აკუმულატორი - rechargeable battery
+დამიწება - grounding
+მაგია - magic
+ელექტროდენი - electric current
+ჯადო - magic, spell
+სიგნალი - signal
+ბედი - fate, fortune
+დეპოზიტი - deposit
+იღბალი - luck
+დისტანციური - remote
+ანაბარი - bank deposit
+მიღება - acceptance, reception
+უიღბლო - unlucky
+სენსორი - sensor
+დეტექტორი - detector
+სკანერი - scanner
+პროცენტი - percent, interest
+პრინტერი - printer
+მონიტორი - monitor
+ხვედრი - lot, fate
+განაკვეთი - rate
+ლეპტოპი - laptop
+ტაბლეტი - tablet
+სმარტფონი - smartphone
+დაცვა - protection, defense
+ნოუთბუქი - notebook computer
+ყურსასმენი - earphone, headphone
+დინამიკი - speaker
+მიკროფონი - microphone
+პროექტორი - projector
+გადასახდელი - amount payable
+დამაკავშირებელი - connector
+საფასური - fee, payment
+პორტატიული - portable
+უსადენო - wireless
+სადენიანი - wired
+ანაზღაურება - remuneration, compensation
+როუტერი - router
+კომპენსაცია - compensation
+სერვერი - server
+მოწყობილობა - device, equipment
+დანადგარი - apparatus, machinery
+აღჭურვილობა - equipment
+ინსტრუმენტი - instrument, tool
+ჯილდო - reward, prize
+პრიზი - prize
+მექანიზმი - mechanism
+მედალი - medal
+შემწეობა - allowance, benefit
+თასი - cup, trophy
+სტიპენდია - scholarship, stipend
+ვენტილი - valve
+ბერკეტი - lever
+მუხრუჭი - brake
+საბურავი - tire
+დაფინანსება - financing
+ბამპერი - bumper
+ინვესტიცია - investment
+ლიგა - league
+ტური - round, tour
+საბარგული - trunk, luggage compartment
+ფინალი - final
+ინვესტირება - investing
+ავტოსადგომი - parking lot
+პარკინგი - parking
+გოლი - goal (sport)
+ავტოფარეხი - garage
+ფრე - draw, tie
+ავტოსერვისი - car repair service
+ინფლაცია - inflation
+ბენზინგასამართი - gas station
+დამუხტვა - charging
+დატენვა - charging, loading
+ბუქსირი - tow truck, towing
+დეფიციტი - deficit, shortage
+ევაკუატორი - tow truck
+სათადარიგო - spare, reserve
+ბალანსი - balance
+რბოლა - race
+ტროტუარი - sidewalk
+ბორდიური - curb
+მოგებიანობა - profitability
+გადასასვლელი - crossing, passage
+ცურვა - swimming
+გზაჯვარედინი - crossroads, intersection
+შემოვლითი - bypass, detour
+შემოვლა - detour, going around
+მაგისტრალი - highway, main line
+რაგბი - rugby
+სახელმწიფოებრიობა - statehood
+ექსპორტი - export
+წვლილი - contribution
+ავტომაგისტრალი - motorway
+კრივი - boxing
+ლიანდაგი - railway track
+იმპორტი - import
+ძიუდო - judo
+კარატე - karate
+ლოკომოტივი - locomotive
+ზიანი - harm, damage
+ტრამვაი - tram
+სრიალი - sliding, skating
+საბაგირო - cable car
+ციგა - sled
+საბითუმო - wholesale
+ტერმინალი - terminal
+ჩოგანი - racket
+ბადე - net
+დაფრენა - landing
+ბილიკი - path, trail
+ეკიპაჟი - crew
+ვაჭრობა - trade
+რისკი - risk
+ბორტგამცილებელი - flight attendant
+გაყიდვა - sale
+ავიაკომპანია - airline
+ავიაცია - aviation
+კარავი - tent
+კოცონი - campfire
+ფარანი - lantern, flashlight
+შესყიდვა - procurement, purchase
+დოკუმენტაცია - documentation
+ტურიზმი - tourism
+ჰამაკი - hammock
+ექსკურსია - excursion
+თოკი - rope
+საბელი - leash, rope
+ფასეულობა - value, valuable object
+სანახაობა - sight, spectacle
+ჯაჭვი - chain
+ღირსშესანიშნაობა - landmark, attraction
+კურორტი - resort
+შენაძენი - purchase, acquisition
+კვანძი - knot
+დასასვენებელი - vacation-related, place for rest
+დასვენება - rest, vacation
+შვებულება - leave, vacation
+გადაზიდვა - transportation, shipping
+ქოხი - hut
+არდადეგები - holidays, school vacation
+ჯავშანი - reservation, armor
+დაჯავშნა - booking
+ბეღელი - barn, granary
+რეზერვაცია - reservation
+რეგისტრატურა - reception desk
+მიწერილობა - correspondence
+მისაღები - reception room, acceptable
+ადმინისტრირება - administration
+გალია - cage
+სერვირება - table setting, serving
+ამანათი - parcel
+აკვანი - cradle
+ეტლი - carriage, stroller
+სადღეგრძელო - toast
+შეფუთვა - packaging
+ჭურჭელი - dishes, utensils
+ეტიკეტი - label, etiquette
+სერვიზი - set of dishes
+ლანგარი - tray, platter
+სანადირო - hunting-related
+თოჯინა - doll
+კუბიკი - cube, building block
+საჭრელი - cutter, cutting tool
+შაში - checkers
+ნარდი - backgammon
+საჭრეთელი - cutting tool
+ბანქო - playing cards
+საფქვავი - grinder
+სათევზაო - fishing-related
+კარტი - playing card, card
+რეკლამა - advertising, advertisement
+ბლენდერი - blender
+მიქსერი - mixer
+კაზინო - casino
+მიკროტალღური - microwave
+მარკეტინგი - marketing
+ყოფა - being, existence
+ტოსტერი - toaster
+ფსონი - bet, stake
+გაყიდვები - sales
+არსი - essence
+სერვისი - service
+არსება - being, creature
+სცენა - stage, scene
+გარანტია - guarantee, warranty
+შოუ - show
+აჯაფსანდალი - vegetable stew
+დაზღვევა - insurance
+ტყემალი - sour plum sauce
+ჩურჩხელა - Georgian nut and grape candy
+გოზინაყი - honey and walnut brittle
+ლობიანი - bean-filled bread
+ლიცენზია - license
+ნახატი - drawing, painting
+ნებართვა - permit, permission
+ესკიზი - sketch
+სერტიფიკატი - certificate
+საფუარი - yeast
+ფუნთუშა - bun, pastry
+ჟანრი - genre
+სტილი - style
+მოწმობა - certificate, ID card
+ხორბალი - wheat
+პირადობა - identity, identification
+რიტმი - rhythm
+ტემპი - tempo, pace
+წიწიბურა - buckwheat
+რეგისტრაცია - registration
+ტონი - tone
+ნოტი - musical note
+მარცვალი - grain, kernel, syllable
+აკორდი - chord
+მარცვლეული - cereals, grains
+განაცხადი - application
+ოქტავა - octave
+ხმაური - noise
+ჭარხალი - beetroot
+სიჩუმე - silence
+აპლიკანტი - applicant
+ტემბრი - timbre
+ნარევი - mixture
+ისპანახი - spinach
+მწვანილი - herbs, greens
+ფორმულარი - form
+ვოკალი - vocals
+ოხრახუში - parsley
+ხელმოწერა - signature
+დუეტი - duet
+ტრიო - trio
+ტარხუნა - tarragon
+ნიახური - celery
+ხელწერა - handwriting, style
+ხსნარი - solution (chemistry)
+ქორო - chorus, choir
+დარიჩინი - cinnamon
+კანცელარია - chancery, office supplies
+მჟავა - acid
+ჯანჯაფილი - ginger
+გიტარა - guitar
+ბასი - bass
+მაიონეზი - mayonnaise
+კეტჩუპი - ketchup
+ჩელო - cello
+ორიგინალი - original
+დოლი - drum
+ფლეიტა - flute
+შხამი - poison
+სულგუნი - Georgian cheese
+შაბლონი - template, pattern
+იმერული - Imeretian
+ტრეკი - track
+სინგლი - single (music)
+საქონელი - cattle, goods
+მიქსი - mix
+საქაღალდე - folder
+სტუდია - studio
+პორტფელი - briefcase, portfolio
+ინდაური - turkey
+კრევეტი - shrimp
+კალმახი - trout
+ჩანაწერი - record, note
+ორაგული - salmon
+ტურნე - tour
+ზეთისხილი - olive
+ავოკადო - avocado
+ჩამონათვალი - enumeration, list
+ანანასი - pineapple
+რეესტრი - registry
+ბროწეული - pomegranate
+კადრი - frame, shot, employee
+მაყვალი - blackberry
+ქიშმიში - raisin
+გრაფიკი - schedule, chart
+დიაგრამა - diagram
+არაქისი - peanut
+კომპოტი - fruit drink, compote
+კატეგორია - category
+ლიმონათი - lemonade
+კოქტეილი - cocktail
+ალკოჰოლი - alcohol
+კლასიფიკაცია - classification
+შამპანური - champagne
+კონიაკი - cognac
+სორტირება - sorting
+არომატი - aroma, flavor
+სურნელი - fragrance
+განაწილება - distribution
+გემოვნება - taste, preference
+აფიშა - poster, event announcement
+ანონსი - announcement, teaser
+კომბინაცია - combination
+შიმშილი - hunger
+წყურვილი - thirst
+დანაყრება - satiation
+თანმიმდევრობა - sequence
+ეთერი - airwaves, broadcast, ether
+კალორია - calorie
+ნახშირწყალი - carbohydrate
+ბლოგი - blog
+მონელება - digestion
+კუჭნაწლავი - gastrointestinal tract
+პოსტი - post
+ნაწლავი - intestine
+ფორუმი - forum
+საყლაპავი - esophagus
+ნიკი - nickname
+ჯირკვალი - gland
+რედაქცია - editorial office, revision
+ჰორმონი - hormone
+სისხლძარღვი - blood vessel
+განახლება - update, renewal
+ბმული - link
+ლინკი - link
+გულისცემა - heartbeat
+თეგი - tag
+გაშვება - launch, release
+ჟანგბადი - oxygen
+დანერგვა - implementation
+ჩატი - chat
+მესიჯი - message
+იმეილი - email
+მოლეკულა - molecule
+განხორციელება - implementation, realization
+მეილი - email
+ელექტრონი - electron
+ფოსტა - mail, post office
+შესრულება - execution, performance
+დასრულება - completion
+ბაქტერია - bacterium
+მიკრობი - microbe
+ძიება - search
+პარაზიტი - parasite
+გაგრძელება - continuation
+იმუნიტეტი - immunity
+იმუნური - immune
+დომენი - domain
+ინფიცირებული - infected
+შეწყვეტა - cessation, termination
+გადამდები - contagious
+აპი - app
+გადაცემა - transmission, broadcast
+გაუქმება - cancellation
+გადამდებლობა - contagiousness
+ონლაინ - online
+ვაქცინა - vaccine
+ოფლაინ - offline
+ვაქცინაცია - vaccination
+შეჩერება - suspension, stopping
+ანტიბიოტიკი - antibiotic
+შეჩერებული - suspended, stopped
+დაგვიანება - delay, lateness
+წვეთები - drops
+კოდი - code
+კაფსულა - capsule
+ცვლადი - variable
+ვადაგასული - expired, overdue
+დოზირება - dosage
+რეცეპტი - prescription, recipe
+თერაპია - therapy
+ღილაკი - button
+რეაბილიტაცია - rehabilitation
